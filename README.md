@@ -1,3 +1,4 @@
+Deployment Link : https://hcl-hospital-dashboard.onrender.com
 # Hospital Admissions & Bed Occupancy Dashboard (Healthcare Analytics)
 
 An end-to-end **Healthcare Operations & Capacity Analytics** project integrating **Python date handling & ETL**, **Oracle SQL dimensional modeling & views** (with a runnable SQLite parity verifier), **Power BI DAX & Power Query M assets**, and a **Live Interactive Web Dashboard** (FastAPI + Plotly) with **Department & Month slicers**, **Peak-Load Day detection**, **Bed-Type / Patient Drill-Down**, and a **20-Patient Manual Verification Audit**.
