@@ -1,0 +1,2307 @@
+patient_id,age,age_group,gender,insurance_type
+PAT-00001,9,0-17,Male,Public / Medicare
+PAT-00002,72,55-74,Female,Public / Medicare
+PAT-00003,61,55-74,Male,Private PPO
+PAT-00004,41,35-54,Male,Public / Medicare
+PAT-00005,40,35-54,Female,Public / Medicare
+PAT-00006,79,75+,Female,Private PPO
+PAT-00007,8,0-17,Female,Public / Medicare
+PAT-00008,65,55-74,Male,Private PPO
+PAT-00009,19,18-34,Female,Private PPO
+PAT-00010,9,0-17,Male,Public / Medicare
+PAT-00011,49,35-54,Male,Private PPO
+PAT-00012,90,75+,Female,Public / Medicare
+PAT-00013,68,55-74,Male,Public / Medicare
+PAT-00014,71,55-74,Female,Public / Medicare
+PAT-00015,67,55-74,Male,Private PPO
+PAT-00016,73,55-74,Male,Private PPO
+PAT-00017,48,35-54,Male,Self-Pay
+PAT-00018,12,0-17,Female,Private PPO
+PAT-00019,78,75+,Male,Private PPO
+PAT-00020,42,35-54,Male,Private PPO
+PAT-00021,47,35-54,Male,Public / Medicare
+PAT-00022,35,35-54,Female,Public / Medicare
+PAT-00023,17,0-17,Female,Public / Medicare
+PAT-00024,86,75+,Female,Public / Medicare
+PAT-00025,72,55-74,Male,Public / Medicare
+PAT-00026,60,55-74,Female,Public / Medicare
+PAT-00027,38,35-54,Female,Self-Pay
+PAT-00028,76,75+,Male,Private PPO
+PAT-00029,51,35-54,Female,Private PPO
+PAT-00030,41,35-54,Female,Public / Medicare
+PAT-00031,42,35-54,Male,Private PPO
+PAT-00032,21,18-34,Male,Private PPO
+PAT-00034,52,35-54,Female,Public / Medicare
+PAT-00035,82,75+,Female,Public / Medicare
+PAT-00036,6,0-17,Female,Self-Pay
+PAT-00037,79,75+,Male,Public / Medicare
+PAT-00038,77,75+,Male,Public / Medicare
+PAT-00039,26,18-34,Male,Private PPO
+PAT-00040,59,55-74,Female,Public / Medicare
+PAT-00041,16,0-17,Male,Public / Medicare
+PAT-00042,70,55-74,Male,HMO
+PAT-00043,65,55-74,Female,Public / Medicare
+PAT-00044,33,18-34,Other,Private PPO
+PAT-00045,7,0-17,Female,Public / Medicare
+PAT-00046,90,75+,Female,Private PPO
+PAT-00047,42,35-54,Male,Private PPO
+PAT-00048,83,75+,Female,Public / Medicare
+PAT-00049,63,55-74,Other,Private PPO
+PAT-00050,72,55-74,Male,HMO
+PAT-00051,70,55-74,Female,Private PPO
+PAT-00052,18,18-34,Male,Private PPO
+PAT-00053,34,18-34,Female,Private PPO
+PAT-00054,43,35-54,Female,Private PPO
+PAT-00055,46,35-54,Female,Self-Pay
+PAT-00056,5,0-17,Male,Public / Medicare
+PAT-00057,51,35-54,Female,Public / Medicare
+PAT-00058,15,0-17,Male,HMO
+PAT-00059,69,55-74,Female,Private PPO
+PAT-00060,63,55-74,Male,Public / Medicare
+PAT-00061,85,75+,Male,Private PPO
+PAT-00062,69,55-74,Male,Private PPO
+PAT-00063,34,18-34,Female,Public / Medicare
+PAT-00064,90,75+,Female,Self-Pay
+PAT-00065,38,35-54,Male,HMO
+PAT-00067,84,75+,Male,Self-Pay
+PAT-00068,35,35-54,Female,Private PPO
+PAT-00069,8,0-17,Female,HMO
+PAT-00070,44,35-54,Male,Public / Medicare
+PAT-00071,74,55-74,Female,Private PPO
+PAT-00072,18,18-34,Female,HMO
+PAT-00073,43,35-54,Female,Public / Medicare
+PAT-00074,12,0-17,Male,Private PPO
+PAT-00075,64,55-74,Female,Public / Medicare
+PAT-00076,44,35-54,Other,Private PPO
+PAT-00077,31,18-34,Female,Private PPO
+PAT-00078,21,18-34,Female,Public / Medicare
+PAT-00079,52,35-54,Female,Private PPO
+PAT-00080,62,55-74,Female,Public / Medicare
+PAT-00081,87,75+,Female,Private PPO
+PAT-00082,41,35-54,Female,HMO
+PAT-00083,15,0-17,Male,Public / Medicare
+PAT-00084,77,75+,Female,Private PPO
+PAT-00085,58,55-74,Female,Public / Medicare
+PAT-00086,65,55-74,Male,Private PPO
+PAT-00087,9,0-17,Female,HMO
+PAT-00088,29,18-34,Male,Public / Medicare
+PAT-00089,71,55-74,Female,Private PPO
+PAT-00090,77,75+,Female,Private PPO
+PAT-00091,41,35-54,Male,Private PPO
+PAT-00093,78,75+,Female,Public / Medicare
+PAT-00094,36,35-54,Male,Public / Medicare
+PAT-00095,83,75+,Female,Private PPO
+PAT-00096,27,18-34,Female,Public / Medicare
+PAT-00097,23,18-34,Female,Self-Pay
+PAT-00098,63,55-74,Female,HMO
+PAT-00099,59,55-74,Male,Public / Medicare
+PAT-00100,13,0-17,Other,HMO
+PAT-00101,77,75+,Male,Self-Pay
+PAT-00102,19,18-34,Male,Public / Medicare
+PAT-00103,75,75+,Female,Public / Medicare
+PAT-00104,1,0-17,Female,Public / Medicare
+PAT-00105,74,55-74,Female,Self-Pay
+PAT-00106,73,55-74,Female,HMO
+PAT-00107,72,55-74,Female,Private PPO
+PAT-00108,62,55-74,Male,Self-Pay
+PAT-00109,44,35-54,Male,Private PPO
+PAT-00110,65,55-74,Female,Public / Medicare
+PAT-00111,26,18-34,Male,Private PPO
+PAT-00112,72,55-74,Male,HMO
+PAT-00113,52,35-54,Female,Private PPO
+PAT-00114,43,35-54,Female,HMO
+PAT-00115,47,35-54,Female,Self-Pay
+PAT-00116,53,35-54,Female,Public / Medicare
+PAT-00117,4,0-17,Male,Private PPO
+PAT-00118,13,0-17,Female,Public / Medicare
+PAT-00119,23,18-34,Male,Public / Medicare
+PAT-00120,11,0-17,Male,Private PPO
+PAT-00121,41,35-54,Female,Private PPO
+PAT-00122,62,55-74,Male,Self-Pay
+PAT-00123,61,55-74,Female,Private PPO
+PAT-00124,44,35-54,Female,Public / Medicare
+PAT-00125,79,75+,Male,Public / Medicare
+PAT-00126,53,35-54,Female,HMO
+PAT-00128,71,55-74,Other,Self-Pay
+PAT-00129,53,35-54,Female,Public / Medicare
+PAT-00130,59,55-74,Female,Self-Pay
+PAT-00132,51,35-54,Female,Public / Medicare
+PAT-00134,52,35-54,Male,Self-Pay
+PAT-00135,74,55-74,Male,Public / Medicare
+PAT-00136,28,18-34,Male,Public / Medicare
+PAT-00137,56,55-74,Male,Self-Pay
+PAT-00138,3,0-17,Female,Public / Medicare
+PAT-00139,32,18-34,Female,Private PPO
+PAT-00140,41,35-54,Female,Private PPO
+PAT-00141,91,75+,Male,Public / Medicare
+PAT-00142,20,18-34,Male,Public / Medicare
+PAT-00143,26,18-34,Female,HMO
+PAT-00144,38,35-54,Male,Public / Medicare
+PAT-00145,92,75+,Female,Public / Medicare
+PAT-00146,79,75+,Female,HMO
+PAT-00147,4,0-17,Male,Public / Medicare
+PAT-00148,22,18-34,Male,Private PPO
+PAT-00149,76,75+,Female,Public / Medicare
+PAT-00150,6,0-17,Female,HMO
+PAT-00151,79,75+,Male,Private PPO
+PAT-00152,26,18-34,Male,Private PPO
+PAT-00153,85,75+,Female,Public / Medicare
+PAT-00154,28,18-34,Female,HMO
+PAT-00155,40,35-54,Male,HMO
+PAT-00156,61,55-74,Male,Public / Medicare
+PAT-00157,12,0-17,Female,Public / Medicare
+PAT-00158,52,35-54,Male,HMO
+PAT-00159,47,35-54,Female,Private PPO
+PAT-00160,73,55-74,Female,Self-Pay
+PAT-00161,92,75+,Male,Self-Pay
+PAT-00162,62,55-74,Male,HMO
+PAT-00163,38,35-54,Female,Private PPO
+PAT-00164,38,35-54,Female,Self-Pay
+PAT-00165,39,35-54,Male,HMO
+PAT-00166,75,75+,Male,Public / Medicare
+PAT-00167,30,18-34,Male,Public / Medicare
+PAT-00168,16,0-17,Male,HMO
+PAT-00169,31,18-34,Female,HMO
+PAT-00170,3,0-17,Female,Public / Medicare
+PAT-00171,10,0-17,Male,Public / Medicare
+PAT-00172,9,0-17,Female,Public / Medicare
+PAT-00173,71,55-74,Female,HMO
+PAT-00174,67,55-74,Male,Public / Medicare
+PAT-00175,65,55-74,Male,Public / Medicare
+PAT-00176,43,35-54,Male,Private PPO
+PAT-00177,66,55-74,Male,Public / Medicare
+PAT-00178,15,0-17,Male,Public / Medicare
+PAT-00179,83,75+,Male,Public / Medicare
+PAT-00180,47,35-54,Female,Private PPO
+PAT-00181,87,75+,Male,Public / Medicare
+PAT-00182,15,0-17,Male,Private PPO
+PAT-00183,46,35-54,Female,Private PPO
+PAT-00185,46,35-54,Female,Self-Pay
+PAT-00186,42,35-54,Male,Private PPO
+PAT-00187,16,0-17,Male,Private PPO
+PAT-00188,36,35-54,Female,Public / Medicare
+PAT-00189,22,18-34,Male,Public / Medicare
+PAT-00190,28,18-34,Female,HMO
+PAT-00191,63,55-74,Male,Public / Medicare
+PAT-00192,58,55-74,Female,Public / Medicare
+PAT-00193,56,55-74,Female,Public / Medicare
+PAT-00194,34,18-34,Female,Private PPO
+PAT-00195,89,75+,Male,Private PPO
+PAT-00196,9,0-17,Male,Private PPO
+PAT-00197,32,18-34,Female,Private PPO
+PAT-00198,11,0-17,Female,Public / Medicare
+PAT-00199,32,18-34,Female,Private PPO
+PAT-00200,89,75+,Male,Private PPO
+PAT-00201,34,18-34,Female,Public / Medicare
+PAT-00202,84,75+,Female,HMO
+PAT-00204,65,55-74,Female,Private PPO
+PAT-00205,43,35-54,Male,Public / Medicare
+PAT-00206,25,18-34,Male,HMO
+PAT-00208,90,75+,Female,Public / Medicare
+PAT-00209,25,18-34,Female,Private PPO
+PAT-00210,72,55-74,Male,Public / Medicare
+PAT-00211,25,18-34,Female,Private PPO
+PAT-00212,66,55-74,Female,Private PPO
+PAT-00213,73,55-74,Female,Public / Medicare
+PAT-00214,42,35-54,Male,Public / Medicare
+PAT-00215,68,55-74,Male,HMO
+PAT-00216,26,18-34,Female,Private PPO
+PAT-00217,8,0-17,Female,Self-Pay
+PAT-00218,9,0-17,Male,Public / Medicare
+PAT-00220,84,75+,Female,HMO
+PAT-00221,12,0-17,Male,Self-Pay
+PAT-00222,42,35-54,Male,Self-Pay
+PAT-00223,65,55-74,Male,Private PPO
+PAT-00225,67,55-74,Male,Private PPO
+PAT-00226,29,18-34,Male,HMO
+PAT-00227,75,75+,Female,Public / Medicare
+PAT-00228,54,35-54,Female,Private PPO
+PAT-00229,51,35-54,Male,Private PPO
+PAT-00230,17,0-17,Male,Public / Medicare
+PAT-00231,43,35-54,Female,Public / Medicare
+PAT-00232,79,75+,Female,Public / Medicare
+PAT-00233,2,0-17,Male,Public / Medicare
+PAT-00234,70,55-74,Female,Private PPO
+PAT-00236,67,55-74,Female,Private PPO
+PAT-00237,62,55-74,Female,Public / Medicare
+PAT-00238,40,35-54,Female,HMO
+PAT-00239,29,18-34,Male,Private PPO
+PAT-00240,58,55-74,Male,HMO
+PAT-00241,13,0-17,Female,Public / Medicare
+PAT-00242,54,35-54,Female,HMO
+PAT-00243,9,0-17,Male,Self-Pay
+PAT-00244,60,55-74,Female,HMO
+PAT-00245,58,55-74,Male,Private PPO
+PAT-00246,8,0-17,Female,Public / Medicare
+PAT-00247,70,55-74,Female,Public / Medicare
+PAT-00248,39,35-54,Female,Private PPO
+PAT-00249,73,55-74,Female,Public / Medicare
+PAT-00250,4,0-17,Female,Public / Medicare
+PAT-00251,17,0-17,Male,Public / Medicare
+PAT-00252,46,35-54,Female,Private PPO
+PAT-00253,18,18-34,Female,Private PPO
+PAT-00254,31,18-34,Female,Private PPO
+PAT-00255,61,55-74,Female,Public / Medicare
+PAT-00256,14,0-17,Female,Public / Medicare
+PAT-00257,63,55-74,Male,Public / Medicare
+PAT-00258,10,0-17,Male,HMO
+PAT-00259,17,0-17,Female,Public / Medicare
+PAT-00260,55,55-74,Female,Private PPO
+PAT-00261,74,55-74,Other,Public / Medicare
+PAT-00263,28,18-34,Male,HMO
+PAT-00264,86,75+,Male,Public / Medicare
+PAT-00265,92,75+,Female,Public / Medicare
+PAT-00266,54,35-54,Female,Private PPO
+PAT-00267,42,35-54,Male,Public / Medicare
+PAT-00268,32,18-34,Male,HMO
+PAT-00269,57,55-74,Female,Private PPO
+PAT-00270,55,55-74,Male,Public / Medicare
+PAT-00271,28,18-34,Male,Self-Pay
+PAT-00272,3,0-17,Female,Public / Medicare
+PAT-00274,89,75+,Male,Public / Medicare
+PAT-00275,39,35-54,Male,Public / Medicare
+PAT-00276,45,35-54,Male,Private PPO
+PAT-00277,43,35-54,Female,HMO
+PAT-00278,73,55-74,Male,Private PPO
+PAT-00279,6,0-17,Female,Self-Pay
+PAT-00280,8,0-17,Male,Public / Medicare
+PAT-00281,26,18-34,Female,Public / Medicare
+PAT-00282,45,35-54,Female,Public / Medicare
+PAT-00283,62,55-74,Male,HMO
+PAT-00284,46,35-54,Female,Self-Pay
+PAT-00285,41,35-54,Male,HMO
+PAT-00286,87,75+,Male,Private PPO
+PAT-00287,15,0-17,Male,Self-Pay
+PAT-00288,53,35-54,Female,HMO
+PAT-00290,44,35-54,Female,Private PPO
+PAT-00291,75,75+,Female,HMO
+PAT-00292,25,18-34,Male,Public / Medicare
+PAT-00293,88,75+,Male,Public / Medicare
+PAT-00294,31,18-34,Female,Private PPO
+PAT-00295,51,35-54,Female,Public / Medicare
+PAT-00296,48,35-54,Male,Public / Medicare
+PAT-00297,79,75+,Female,HMO
+PAT-00298,41,35-54,Female,HMO
+PAT-00299,27,18-34,Male,Public / Medicare
+PAT-00300,2,0-17,Female,Self-Pay
+PAT-00301,34,18-34,Female,Private PPO
+PAT-00302,77,75+,Female,HMO
+PAT-00303,1,0-17,Male,Private PPO
+PAT-00304,83,75+,Female,HMO
+PAT-00305,50,35-54,Female,Public / Medicare
+PAT-00306,13,0-17,Male,Public / Medicare
+PAT-00307,28,18-34,Male,Private PPO
+PAT-00308,51,35-54,Male,Private PPO
+PAT-00309,30,18-34,Male,Public / Medicare
+PAT-00310,10,0-17,Male,Public / Medicare
+PAT-00311,62,55-74,Female,Public / Medicare
+PAT-00312,62,55-74,Female,Public / Medicare
+PAT-00313,11,0-17,Male,HMO
+PAT-00314,26,18-34,Female,Public / Medicare
+PAT-00315,23,18-34,Female,Private PPO
+PAT-00316,61,55-74,Male,Private PPO
+PAT-00317,68,55-74,Female,Public / Medicare
+PAT-00318,67,55-74,Female,Public / Medicare
+PAT-00319,87,75+,Female,Public / Medicare
+PAT-00320,71,55-74,Male,Public / Medicare
+PAT-00321,30,18-34,Male,Private PPO
+PAT-00322,10,0-17,Male,Public / Medicare
+PAT-00324,85,75+,Male,Private PPO
+PAT-00325,90,75+,Female,Private PPO
+PAT-00326,22,18-34,Female,Public / Medicare
+PAT-00327,22,18-34,Male,Private PPO
+PAT-00328,4,0-17,Male,Public / Medicare
+PAT-00329,13,0-17,Female,Private PPO
+PAT-00330,52,35-54,Female,Public / Medicare
+PAT-00331,51,35-54,Male,Public / Medicare
+PAT-00332,35,35-54,Other,Public / Medicare
+PAT-00333,29,18-34,Male,Private PPO
+PAT-00334,77,75+,Male,Public / Medicare
+PAT-00335,43,35-54,Male,Private PPO
+PAT-00336,75,75+,Female,HMO
+PAT-00337,89,75+,Other,Public / Medicare
+PAT-00338,30,18-34,Male,Private PPO
+PAT-00339,19,18-34,Male,Self-Pay
+PAT-00340,88,75+,Female,Public / Medicare
+PAT-00341,59,55-74,Male,Public / Medicare
+PAT-00342,27,18-34,Female,Public / Medicare
+PAT-00343,58,55-74,Female,Private PPO
+PAT-00344,48,35-54,Male,Public / Medicare
+PAT-00346,24,18-34,Male,Private PPO
+PAT-00347,92,75+,Male,Self-Pay
+PAT-00348,87,75+,Male,Private PPO
+PAT-00349,17,0-17,Male,Self-Pay
+PAT-00351,50,35-54,Male,HMO
+PAT-00352,5,0-17,Male,Public / Medicare
+PAT-00353,28,18-34,Female,Public / Medicare
+PAT-00354,41,35-54,Male,Private PPO
+PAT-00355,90,75+,Female,Public / Medicare
+PAT-00356,92,75+,Male,Private PPO
+PAT-00357,14,0-17,Male,Private PPO
+PAT-00358,83,75+,Female,Public / Medicare
+PAT-00359,9,0-17,Female,Private PPO
+PAT-00360,69,55-74,Female,Public / Medicare
+PAT-00361,78,75+,Female,Self-Pay
+PAT-00362,82,75+,Male,Private PPO
+PAT-00363,21,18-34,Male,Self-Pay
+PAT-00364,83,75+,Male,Public / Medicare
+PAT-00366,48,35-54,Female,Private PPO
+PAT-00367,44,35-54,Male,Public / Medicare
+PAT-00368,30,18-34,Male,Private PPO
+PAT-00369,3,0-17,Female,Public / Medicare
+PAT-00370,72,55-74,Female,Public / Medicare
+PAT-00371,31,18-34,Male,HMO
+PAT-00372,61,55-74,Female,Private PPO
+PAT-00373,38,35-54,Female,Self-Pay
+PAT-00374,35,35-54,Male,Private PPO
+PAT-00375,82,75+,Female,Public / Medicare
+PAT-00376,9,0-17,Female,Self-Pay
+PAT-00377,68,55-74,Female,Private PPO
+PAT-00378,69,55-74,Male,Private PPO
+PAT-00379,35,35-54,Male,Public / Medicare
+PAT-00380,25,18-34,Female,Public / Medicare
+PAT-00381,1,0-17,Male,Private PPO
+PAT-00382,87,75+,Male,Public / Medicare
+PAT-00383,88,75+,Male,Self-Pay
+PAT-00384,23,18-34,Female,Private PPO
+PAT-00385,3,0-17,Female,Self-Pay
+PAT-00386,12,0-17,Male,Public / Medicare
+PAT-00387,7,0-17,Female,Private PPO
+PAT-00388,77,75+,Male,Public / Medicare
+PAT-00390,15,0-17,Female,Public / Medicare
+PAT-00391,69,55-74,Male,Private PPO
+PAT-00392,17,0-17,Male,Private PPO
+PAT-00393,34,18-34,Female,HMO
+PAT-00394,56,55-74,Male,Public / Medicare
+PAT-00395,67,55-74,Male,Public / Medicare
+PAT-00396,81,75+,Male,Private PPO
+PAT-00397,5,0-17,Male,HMO
+PAT-00398,19,18-34,Female,HMO
+PAT-00399,26,18-34,Female,Self-Pay
+PAT-00400,29,18-34,Female,HMO
+PAT-00401,92,75+,Female,Public / Medicare
+PAT-00402,72,55-74,Male,Self-Pay
+PAT-00403,30,18-34,Female,Public / Medicare
+PAT-00404,90,75+,Male,Public / Medicare
+PAT-00405,46,35-54,Male,Private PPO
+PAT-00406,47,35-54,Female,Public / Medicare
+PAT-00407,40,35-54,Female,Private PPO
+PAT-00408,14,0-17,Male,Public / Medicare
+PAT-00409,86,75+,Male,Public / Medicare
+PAT-00410,2,0-17,Male,Private PPO
+PAT-00411,17,0-17,Male,Public / Medicare
+PAT-00412,22,18-34,Male,HMO
+PAT-00413,26,18-34,Male,Private PPO
+PAT-00414,13,0-17,Female,Private PPO
+PAT-00415,2,0-17,Male,HMO
+PAT-00416,63,55-74,Male,Private PPO
+PAT-00417,90,75+,Male,Private PPO
+PAT-00418,12,0-17,Male,Public / Medicare
+PAT-00419,28,18-34,Male,Public / Medicare
+PAT-00420,47,35-54,Female,Self-Pay
+PAT-00421,86,75+,Female,Private PPO
+PAT-00422,64,55-74,Male,HMO
+PAT-00423,71,55-74,Male,HMO
+PAT-00424,54,35-54,Female,Public / Medicare
+PAT-00425,39,35-54,Male,HMO
+PAT-00426,19,18-34,Male,Public / Medicare
+PAT-00427,80,75+,Female,Private PPO
+PAT-00428,74,55-74,Male,Self-Pay
+PAT-00429,3,0-17,Male,Private PPO
+PAT-00430,66,55-74,Female,Private PPO
+PAT-00431,8,0-17,Male,Private PPO
+PAT-00432,68,55-74,Male,HMO
+PAT-00433,76,75+,Female,HMO
+PAT-00434,13,0-17,Female,Public / Medicare
+PAT-00435,40,35-54,Female,Private PPO
+PAT-00436,12,0-17,Male,HMO
+PAT-00437,53,35-54,Female,Public / Medicare
+PAT-00438,86,75+,Male,Private PPO
+PAT-00439,8,0-17,Female,HMO
+PAT-00440,37,35-54,Female,Private PPO
+PAT-00441,90,75+,Female,Public / Medicare
+PAT-00442,28,18-34,Female,HMO
+PAT-00443,13,0-17,Male,Private PPO
+PAT-00444,45,35-54,Female,Private PPO
+PAT-00445,47,35-54,Female,Private PPO
+PAT-00446,61,55-74,Male,Private PPO
+PAT-00447,29,18-34,Female,HMO
+PAT-00448,88,75+,Female,Public / Medicare
+PAT-00449,48,35-54,Female,Public / Medicare
+PAT-00450,27,18-34,Male,Private PPO
+PAT-00451,89,75+,Other,Public / Medicare
+PAT-00452,86,75+,Male,Private PPO
+PAT-00453,46,35-54,Female,Private PPO
+PAT-00454,3,0-17,Male,HMO
+PAT-00455,55,55-74,Female,Private PPO
+PAT-00457,14,0-17,Female,HMO
+PAT-00458,59,55-74,Male,Public / Medicare
+PAT-00459,78,75+,Male,Private PPO
+PAT-00460,10,0-17,Male,Private PPO
+PAT-00461,67,55-74,Male,HMO
+PAT-00462,13,0-17,Male,HMO
+PAT-00463,69,55-74,Male,Public / Medicare
+PAT-00464,39,35-54,Female,Private PPO
+PAT-00465,1,0-17,Male,Public / Medicare
+PAT-00466,89,75+,Female,HMO
+PAT-00467,16,0-17,Female,Public / Medicare
+PAT-00468,55,55-74,Male,Self-Pay
+PAT-00469,17,0-17,Male,HMO
+PAT-00470,86,75+,Male,Public / Medicare
+PAT-00471,68,55-74,Male,Private PPO
+PAT-00472,75,75+,Male,HMO
+PAT-00473,40,35-54,Female,Public / Medicare
+PAT-00474,43,35-54,Male,Public / Medicare
+PAT-00475,59,55-74,Male,HMO
+PAT-00476,73,55-74,Male,Self-Pay
+PAT-00477,78,75+,Male,HMO
+PAT-00478,2,0-17,Female,HMO
+PAT-00479,62,55-74,Female,Private PPO
+PAT-00480,11,0-17,Female,Private PPO
+PAT-00481,27,18-34,Male,Private PPO
+PAT-00482,77,75+,Male,Self-Pay
+PAT-00483,24,18-34,Female,Public / Medicare
+PAT-00484,74,55-74,Female,HMO
+PAT-00486,22,18-34,Female,Public / Medicare
+PAT-00487,31,18-34,Male,HMO
+PAT-00488,49,35-54,Female,Public / Medicare
+PAT-00489,71,55-74,Female,Self-Pay
+PAT-00490,56,55-74,Female,Private PPO
+PAT-00491,86,75+,Female,HMO
+PAT-00492,80,75+,Female,Private PPO
+PAT-00493,70,55-74,Male,HMO
+PAT-00494,56,55-74,Male,Public / Medicare
+PAT-00495,27,18-34,Male,Public / Medicare
+PAT-00496,38,35-54,Female,Public / Medicare
+PAT-00497,11,0-17,Female,Public / Medicare
+PAT-00498,35,35-54,Male,Public / Medicare
+PAT-00499,86,75+,Female,Private PPO
+PAT-00500,40,35-54,Male,HMO
+PAT-00501,11,0-17,Female,Private PPO
+PAT-00502,60,55-74,Male,Self-Pay
+PAT-00503,89,75+,Female,Public / Medicare
+PAT-00504,80,75+,Female,Public / Medicare
+PAT-00505,26,18-34,Male,Private PPO
+PAT-00506,42,35-54,Male,Private PPO
+PAT-00507,49,35-54,Male,Public / Medicare
+PAT-00508,23,18-34,Male,Public / Medicare
+PAT-00509,25,18-34,Female,Private PPO
+PAT-00510,22,18-34,Female,HMO
+PAT-00511,92,75+,Female,Public / Medicare
+PAT-00512,69,55-74,Male,Public / Medicare
+PAT-00513,78,75+,Female,HMO
+PAT-00514,76,75+,Female,HMO
+PAT-00515,89,75+,Female,Public / Medicare
+PAT-00516,10,0-17,Female,Public / Medicare
+PAT-00517,82,75+,Male,Public / Medicare
+PAT-00518,7,0-17,Female,HMO
+PAT-00519,44,35-54,Female,Public / Medicare
+PAT-00520,55,55-74,Female,Public / Medicare
+PAT-00521,33,18-34,Male,Private PPO
+PAT-00522,14,0-17,Male,Private PPO
+PAT-00523,18,18-34,Male,Private PPO
+PAT-00524,76,75+,Female,Private PPO
+PAT-00525,30,18-34,Male,Public / Medicare
+PAT-00526,29,18-34,Male,HMO
+PAT-00527,85,75+,Male,Private PPO
+PAT-00529,85,75+,Female,Public / Medicare
+PAT-00530,85,75+,Male,Private PPO
+PAT-00531,56,55-74,Male,Public / Medicare
+PAT-00532,16,0-17,Female,Private PPO
+PAT-00533,15,0-17,Female,Public / Medicare
+PAT-00534,27,18-34,Male,Private PPO
+PAT-00535,54,35-54,Female,Self-Pay
+PAT-00536,15,0-17,Male,Private PPO
+PAT-00537,42,35-54,Male,Public / Medicare
+PAT-00538,11,0-17,Male,HMO
+PAT-00539,50,35-54,Male,HMO
+PAT-00541,66,55-74,Female,Public / Medicare
+PAT-00542,6,0-17,Female,Private PPO
+PAT-00543,18,18-34,Female,Public / Medicare
+PAT-00544,17,0-17,Female,Private PPO
+PAT-00545,77,75+,Female,Public / Medicare
+PAT-00546,5,0-17,Male,Public / Medicare
+PAT-00547,40,35-54,Male,Public / Medicare
+PAT-00548,55,55-74,Female,Private PPO
+PAT-00549,48,35-54,Male,Private PPO
+PAT-00550,63,55-74,Male,Private PPO
+PAT-00551,74,55-74,Female,Public / Medicare
+PAT-00552,37,35-54,Female,Private PPO
+PAT-00553,77,75+,Male,HMO
+PAT-00554,30,18-34,Male,Self-Pay
+PAT-00557,68,55-74,Male,Public / Medicare
+PAT-00558,81,75+,Female,HMO
+PAT-00559,73,55-74,Female,HMO
+PAT-00560,79,75+,Male,HMO
+PAT-00561,50,35-54,Male,Self-Pay
+PAT-00562,4,0-17,Male,Private PPO
+PAT-00563,46,35-54,Male,Public / Medicare
+PAT-00564,17,0-17,Male,HMO
+PAT-00565,82,75+,Female,Public / Medicare
+PAT-00566,22,18-34,Male,Public / Medicare
+PAT-00567,21,18-34,Female,Public / Medicare
+PAT-00568,23,18-34,Male,Private PPO
+PAT-00569,60,55-74,Female,Public / Medicare
+PAT-00570,53,35-54,Male,Public / Medicare
+PAT-00571,88,75+,Male,Public / Medicare
+PAT-00572,39,35-54,Female,Public / Medicare
+PAT-00573,26,18-34,Female,Private PPO
+PAT-00574,5,0-17,Male,Private PPO
+PAT-00575,1,0-17,Female,Public / Medicare
+PAT-00576,35,35-54,Female,Private PPO
+PAT-00577,86,75+,Male,Public / Medicare
+PAT-00578,49,35-54,Male,Private PPO
+PAT-00579,83,75+,Female,Public / Medicare
+PAT-00580,10,0-17,Male,Public / Medicare
+PAT-00581,9,0-17,Female,Public / Medicare
+PAT-00582,77,75+,Male,Private PPO
+PAT-00583,10,0-17,Male,Public / Medicare
+PAT-00585,38,35-54,Female,Public / Medicare
+PAT-00586,86,75+,Female,Public / Medicare
+PAT-00587,64,55-74,Female,Public / Medicare
+PAT-00588,10,0-17,Female,HMO
+PAT-00589,78,75+,Female,Public / Medicare
+PAT-00590,78,75+,Male,Private PPO
+PAT-00591,74,55-74,Male,HMO
+PAT-00592,84,75+,Female,HMO
+PAT-00593,23,18-34,Female,Public / Medicare
+PAT-00594,91,75+,Male,HMO
+PAT-00595,30,18-34,Male,Private PPO
+PAT-00596,74,55-74,Male,Public / Medicare
+PAT-00597,54,35-54,Female,Public / Medicare
+PAT-00598,72,55-74,Female,HMO
+PAT-00599,58,55-74,Male,HMO
+PAT-00600,60,55-74,Male,Public / Medicare
+PAT-00601,57,55-74,Male,Public / Medicare
+PAT-00602,72,55-74,Male,Private PPO
+PAT-00603,68,55-74,Female,Public / Medicare
+PAT-00604,13,0-17,Female,Public / Medicare
+PAT-00605,76,75+,Female,Private PPO
+PAT-00606,50,35-54,Female,Private PPO
+PAT-00607,30,18-34,Male,Public / Medicare
+PAT-00608,48,35-54,Male,HMO
+PAT-00609,89,75+,Male,Public / Medicare
+PAT-00610,79,75+,Female,Public / Medicare
+PAT-00611,77,75+,Male,HMO
+PAT-00612,43,35-54,Male,Public / Medicare
+PAT-00613,73,55-74,Male,Private PPO
+PAT-00614,36,35-54,Male,HMO
+PAT-00615,64,55-74,Female,Self-Pay
+PAT-00616,59,55-74,Male,Private PPO
+PAT-00617,23,18-34,Male,HMO
+PAT-00618,25,18-34,Male,Public / Medicare
+PAT-00621,40,35-54,Female,Private PPO
+PAT-00622,44,35-54,Female,Private PPO
+PAT-00623,16,0-17,Female,HMO
+PAT-00624,39,35-54,Female,HMO
+PAT-00625,56,55-74,Male,Private PPO
+PAT-00626,22,18-34,Female,Private PPO
+PAT-00627,32,18-34,Male,HMO
+PAT-00628,34,18-34,Male,Private PPO
+PAT-00629,47,35-54,Male,Private PPO
+PAT-00630,34,18-34,Female,Private PPO
+PAT-00631,68,55-74,Female,Public / Medicare
+PAT-00632,31,18-34,Female,HMO
+PAT-00633,40,35-54,Female,Private PPO
+PAT-00634,35,35-54,Female,Public / Medicare
+PAT-00635,17,0-17,Female,Private PPO
+PAT-00636,64,55-74,Female,Private PPO
+PAT-00637,22,18-34,Female,Public / Medicare
+PAT-00638,28,18-34,Female,Public / Medicare
+PAT-00639,73,55-74,Female,Private PPO
+PAT-00640,88,75+,Male,Private PPO
+PAT-00641,62,55-74,Female,Public / Medicare
+PAT-00642,85,75+,Male,Public / Medicare
+PAT-00643,79,75+,Male,Private PPO
+PAT-00644,45,35-54,Male,HMO
+PAT-00645,71,55-74,Female,Private PPO
+PAT-00646,31,18-34,Female,Public / Medicare
+PAT-00647,43,35-54,Male,Private PPO
+PAT-00648,50,35-54,Female,Private PPO
+PAT-00649,89,75+,Male,Public / Medicare
+PAT-00650,79,75+,Female,HMO
+PAT-00651,46,35-54,Male,Private PPO
+PAT-00652,61,55-74,Male,Private PPO
+PAT-00653,19,18-34,Male,Private PPO
+PAT-00654,75,75+,Male,Private PPO
+PAT-00655,51,35-54,Female,Public / Medicare
+PAT-00656,50,35-54,Female,Public / Medicare
+PAT-00657,71,55-74,Male,Private PPO
+PAT-00658,59,55-74,Female,Public / Medicare
+PAT-00661,17,0-17,Male,HMO
+PAT-00662,68,55-74,Female,Public / Medicare
+PAT-00663,4,0-17,Male,Public / Medicare
+PAT-00664,19,18-34,Female,Public / Medicare
+PAT-00665,55,55-74,Male,HMO
+PAT-00666,64,55-74,Male,Public / Medicare
+PAT-00667,47,35-54,Female,Public / Medicare
+PAT-00668,80,75+,Male,Public / Medicare
+PAT-00669,85,75+,Female,Public / Medicare
+PAT-00670,13,0-17,Male,Private PPO
+PAT-00671,88,75+,Male,Public / Medicare
+PAT-00672,57,55-74,Male,Private PPO
+PAT-00673,59,55-74,Male,Public / Medicare
+PAT-00674,9,0-17,Male,Self-Pay
+PAT-00675,58,55-74,Female,Public / Medicare
+PAT-00676,67,55-74,Female,Private PPO
+PAT-00678,8,0-17,Male,Public / Medicare
+PAT-00679,49,35-54,Female,Private PPO
+PAT-00680,87,75+,Male,Private PPO
+PAT-00681,67,55-74,Female,HMO
+PAT-00683,89,75+,Male,Public / Medicare
+PAT-00684,89,75+,Male,Public / Medicare
+PAT-00685,16,0-17,Female,Self-Pay
+PAT-00686,74,55-74,Female,Private PPO
+PAT-00687,38,35-54,Female,Public / Medicare
+PAT-00688,55,55-74,Female,Private PPO
+PAT-00689,41,35-54,Female,Self-Pay
+PAT-00690,73,55-74,Female,Public / Medicare
+PAT-00691,92,75+,Male,HMO
+PAT-00692,74,55-74,Male,HMO
+PAT-00693,86,75+,Female,Public / Medicare
+PAT-00694,88,75+,Male,Private PPO
+PAT-00695,9,0-17,Female,Private PPO
+PAT-00696,24,18-34,Female,Public / Medicare
+PAT-00697,67,55-74,Female,Public / Medicare
+PAT-00698,55,55-74,Male,Private PPO
+PAT-00699,5,0-17,Male,Private PPO
+PAT-00700,9,0-17,Female,Public / Medicare
+PAT-00701,48,35-54,Female,Public / Medicare
+PAT-00702,57,55-74,Female,HMO
+PAT-00703,16,0-17,Female,Public / Medicare
+PAT-00704,16,0-17,Male,Private PPO
+PAT-00705,12,0-17,Female,Private PPO
+PAT-00706,52,35-54,Female,Public / Medicare
+PAT-00707,1,0-17,Female,Private PPO
+PAT-00708,53,35-54,Female,Public / Medicare
+PAT-00709,44,35-54,Male,Public / Medicare
+PAT-00710,43,35-54,Male,Public / Medicare
+PAT-00711,63,55-74,Male,Private PPO
+PAT-00712,49,35-54,Male,Private PPO
+PAT-00713,67,55-74,Female,Private PPO
+PAT-00714,71,55-74,Male,Self-Pay
+PAT-00715,85,75+,Female,Public / Medicare
+PAT-00716,74,55-74,Male,Public / Medicare
+PAT-00718,46,35-54,Male,Private PPO
+PAT-00719,22,18-34,Female,Public / Medicare
+PAT-00720,56,55-74,Male,HMO
+PAT-00722,86,75+,Female,Private PPO
+PAT-00723,78,75+,Male,HMO
+PAT-00724,12,0-17,Female,HMO
+PAT-00725,73,55-74,Female,Public / Medicare
+PAT-00726,11,0-17,Female,Public / Medicare
+PAT-00727,67,55-74,Female,Self-Pay
+PAT-00728,9,0-17,Male,Self-Pay
+PAT-00729,45,35-54,Male,Public / Medicare
+PAT-00730,61,55-74,Male,Public / Medicare
+PAT-00731,68,55-74,Female,HMO
+PAT-00732,39,35-54,Male,Public / Medicare
+PAT-00733,85,75+,Female,Public / Medicare
+PAT-00734,72,55-74,Male,HMO
+PAT-00735,20,18-34,Male,Public / Medicare
+PAT-00736,62,55-74,Male,Private PPO
+PAT-00737,68,55-74,Female,Self-Pay
+PAT-00738,31,18-34,Male,HMO
+PAT-00739,68,55-74,Male,Public / Medicare
+PAT-00740,83,75+,Male,HMO
+PAT-00741,76,75+,Male,Public / Medicare
+PAT-00742,71,55-74,Female,Private PPO
+PAT-00743,59,55-74,Female,Private PPO
+PAT-00744,25,18-34,Female,Private PPO
+PAT-00745,74,55-74,Female,Public / Medicare
+PAT-00746,34,18-34,Male,Public / Medicare
+PAT-00747,49,35-54,Other,Public / Medicare
+PAT-00748,29,18-34,Male,Self-Pay
+PAT-00749,29,18-34,Female,Private PPO
+PAT-00750,15,0-17,Female,HMO
+PAT-00751,89,75+,Male,Self-Pay
+PAT-00752,14,0-17,Female,Private PPO
+PAT-00753,8,0-17,Male,Public / Medicare
+PAT-00754,87,75+,Female,HMO
+PAT-00755,52,35-54,Female,Public / Medicare
+PAT-00756,41,35-54,Male,Private PPO
+PAT-00757,68,55-74,Male,Self-Pay
+PAT-00758,36,35-54,Female,HMO
+PAT-00759,12,0-17,Male,Private PPO
+PAT-00760,68,55-74,Female,Private PPO
+PAT-00761,17,0-17,Female,Public / Medicare
+PAT-00762,51,35-54,Male,Private PPO
+PAT-00763,88,75+,Female,Private PPO
+PAT-00764,87,75+,Female,Public / Medicare
+PAT-00765,34,18-34,Female,Self-Pay
+PAT-00766,72,55-74,Female,HMO
+PAT-00768,45,35-54,Male,Private PPO
+PAT-00769,13,0-17,Male,Private PPO
+PAT-00770,35,35-54,Female,Private PPO
+PAT-00771,60,55-74,Male,Public / Medicare
+PAT-00772,91,75+,Female,Public / Medicare
+PAT-00773,1,0-17,Male,HMO
+PAT-00774,67,55-74,Male,Private PPO
+PAT-00775,78,75+,Male,Private PPO
+PAT-00776,88,75+,Male,Private PPO
+PAT-00777,39,35-54,Female,Public / Medicare
+PAT-00778,11,0-17,Female,HMO
+PAT-00779,25,18-34,Female,Private PPO
+PAT-00780,79,75+,Female,HMO
+PAT-00781,81,75+,Male,Private PPO
+PAT-00782,59,55-74,Female,Public / Medicare
+PAT-00783,12,0-17,Other,Private PPO
+PAT-00784,12,0-17,Male,HMO
+PAT-00785,44,35-54,Male,Public / Medicare
+PAT-00786,55,55-74,Male,Private PPO
+PAT-00787,3,0-17,Female,Private PPO
+PAT-00788,64,55-74,Female,HMO
+PAT-00789,51,35-54,Male,Private PPO
+PAT-00790,2,0-17,Female,Self-Pay
+PAT-00791,9,0-17,Female,HMO
+PAT-00792,42,35-54,Female,Public / Medicare
+PAT-00793,67,55-74,Female,Public / Medicare
+PAT-00794,76,75+,Female,Private PPO
+PAT-00795,40,35-54,Female,Self-Pay
+PAT-00797,90,75+,Female,Private PPO
+PAT-00798,43,35-54,Male,Public / Medicare
+PAT-00799,30,18-34,Female,Private PPO
+PAT-00800,41,35-54,Female,Public / Medicare
+PAT-00801,2,0-17,Male,Public / Medicare
+PAT-00802,28,18-34,Male,Private PPO
+PAT-00803,48,35-54,Male,HMO
+PAT-00804,85,75+,Male,HMO
+PAT-00805,68,55-74,Female,Public / Medicare
+PAT-00806,72,55-74,Male,Private PPO
+PAT-00807,51,35-54,Male,HMO
+PAT-00808,11,0-17,Female,Private PPO
+PAT-00809,36,35-54,Female,Private PPO
+PAT-00810,92,75+,Female,Self-Pay
+PAT-00811,5,0-17,Female,HMO
+PAT-00812,81,75+,Male,Public / Medicare
+PAT-00813,63,55-74,Female,Public / Medicare
+PAT-00814,27,18-34,Female,Private PPO
+PAT-00816,77,75+,Female,Private PPO
+PAT-00817,4,0-17,Male,HMO
+PAT-00818,10,0-17,Male,Public / Medicare
+PAT-00819,62,55-74,Female,Private PPO
+PAT-00820,92,75+,Female,Private PPO
+PAT-00821,3,0-17,Female,Public / Medicare
+PAT-00823,13,0-17,Female,Private PPO
+PAT-00824,60,55-74,Female,HMO
+PAT-00825,58,55-74,Female,Public / Medicare
+PAT-00826,9,0-17,Male,Public / Medicare
+PAT-00827,63,55-74,Male,Private PPO
+PAT-00828,83,75+,Male,Private PPO
+PAT-00829,80,75+,Female,Public / Medicare
+PAT-00830,3,0-17,Male,Private PPO
+PAT-00831,23,18-34,Male,Public / Medicare
+PAT-00832,23,18-34,Female,Public / Medicare
+PAT-00833,42,35-54,Female,HMO
+PAT-00834,14,0-17,Male,Private PPO
+PAT-00835,79,75+,Male,HMO
+PAT-00836,72,55-74,Female,HMO
+PAT-00837,75,75+,Male,HMO
+PAT-00838,19,18-34,Female,Public / Medicare
+PAT-00839,2,0-17,Male,Public / Medicare
+PAT-00840,84,75+,Male,Public / Medicare
+PAT-00841,27,18-34,Female,HMO
+PAT-00842,61,55-74,Female,Self-Pay
+PAT-00843,84,75+,Male,Public / Medicare
+PAT-00844,4,0-17,Male,Public / Medicare
+PAT-00845,1,0-17,Male,Public / Medicare
+PAT-00846,1,0-17,Male,HMO
+PAT-00847,15,0-17,Female,Private PPO
+PAT-00848,5,0-17,Female,Public / Medicare
+PAT-00849,76,75+,Female,Public / Medicare
+PAT-00850,56,55-74,Female,Private PPO
+PAT-00851,91,75+,Male,Private PPO
+PAT-00852,74,55-74,Female,Private PPO
+PAT-00853,89,75+,Female,Self-Pay
+PAT-00854,22,18-34,Male,Public / Medicare
+PAT-00855,27,18-34,Female,HMO
+PAT-00856,79,75+,Male,Private PPO
+PAT-00857,23,18-34,Female,HMO
+PAT-00858,6,0-17,Female,Private PPO
+PAT-00859,62,55-74,Male,Private PPO
+PAT-00860,74,55-74,Male,Private PPO
+PAT-00861,90,75+,Male,Public / Medicare
+PAT-00862,86,75+,Female,Self-Pay
+PAT-00864,72,55-74,Male,Private PPO
+PAT-00865,78,75+,Male,Public / Medicare
+PAT-00866,65,55-74,Male,Private PPO
+PAT-00867,76,75+,Male,Public / Medicare
+PAT-00868,78,75+,Male,Public / Medicare
+PAT-00869,42,35-54,Male,Public / Medicare
+PAT-00870,4,0-17,Female,Public / Medicare
+PAT-00871,42,35-54,Female,Private PPO
+PAT-00873,11,0-17,Male,HMO
+PAT-00874,12,0-17,Male,Public / Medicare
+PAT-00875,65,55-74,Female,Public / Medicare
+PAT-00876,47,35-54,Female,Private PPO
+PAT-00877,50,35-54,Male,Public / Medicare
+PAT-00878,69,55-74,Female,HMO
+PAT-00879,51,35-54,Female,Public / Medicare
+PAT-00880,58,55-74,Male,Private PPO
+PAT-00881,8,0-17,Male,Private PPO
+PAT-00882,79,75+,Male,Public / Medicare
+PAT-00883,42,35-54,Female,Private PPO
+PAT-00884,15,0-17,Female,Self-Pay
+PAT-00885,75,75+,Female,Public / Medicare
+PAT-00886,68,55-74,Female,Private PPO
+PAT-00887,5,0-17,Female,Public / Medicare
+PAT-00888,18,18-34,Male,HMO
+PAT-00889,2,0-17,Female,Public / Medicare
+PAT-00890,25,18-34,Male,Public / Medicare
+PAT-00891,10,0-17,Male,HMO
+PAT-00892,66,55-74,Male,HMO
+PAT-00893,49,35-54,Female,Public / Medicare
+PAT-00894,91,75+,Male,Public / Medicare
+PAT-00895,69,55-74,Female,Public / Medicare
+PAT-00896,57,55-74,Female,Public / Medicare
+PAT-00897,47,35-54,Male,Self-Pay
+PAT-00898,6,0-17,Male,Public / Medicare
+PAT-00899,7,0-17,Male,Private PPO
+PAT-00900,57,55-74,Female,Private PPO
+PAT-00901,1,0-17,Male,Private PPO
+PAT-00902,4,0-17,Female,Public / Medicare
+PAT-00903,21,18-34,Male,Public / Medicare
+PAT-00904,82,75+,Male,Public / Medicare
+PAT-00905,43,35-54,Male,Self-Pay
+PAT-00906,66,55-74,Female,Self-Pay
+PAT-00907,38,35-54,Male,Private PPO
+PAT-00909,35,35-54,Female,Private PPO
+PAT-00910,9,0-17,Male,Public / Medicare
+PAT-00911,71,55-74,Male,Private PPO
+PAT-00912,17,0-17,Male,Self-Pay
+PAT-00913,35,35-54,Male,Public / Medicare
+PAT-00914,91,75+,Male,Public / Medicare
+PAT-00915,55,55-74,Male,Self-Pay
+PAT-00916,43,35-54,Female,Private PPO
+PAT-00917,50,35-54,Male,Self-Pay
+PAT-00918,73,55-74,Male,HMO
+PAT-00919,24,18-34,Female,Private PPO
+PAT-00920,59,55-74,Female,Self-Pay
+PAT-00921,81,75+,Female,Self-Pay
+PAT-00922,53,35-54,Male,Private PPO
+PAT-00923,42,35-54,Male,HMO
+PAT-00925,23,18-34,Female,Public / Medicare
+PAT-00926,88,75+,Female,Public / Medicare
+PAT-00927,50,35-54,Female,Private PPO
+PAT-00929,39,35-54,Male,Public / Medicare
+PAT-00930,54,35-54,Male,HMO
+PAT-00931,50,35-54,Male,Private PPO
+PAT-00932,65,55-74,Female,Private PPO
+PAT-00933,24,18-34,Female,Public / Medicare
+PAT-00934,60,55-74,Female,Public / Medicare
+PAT-00935,41,35-54,Female,Public / Medicare
+PAT-00936,87,75+,Male,Self-Pay
+PAT-00937,15,0-17,Female,Private PPO
+PAT-00938,14,0-17,Female,Private PPO
+PAT-00939,43,35-54,Male,Public / Medicare
+PAT-00940,47,35-54,Female,Public / Medicare
+PAT-00941,64,55-74,Female,Private PPO
+PAT-00942,38,35-54,Male,Private PPO
+PAT-00943,85,75+,Female,Public / Medicare
+PAT-00944,44,35-54,Male,Public / Medicare
+PAT-00945,12,0-17,Male,Public / Medicare
+PAT-00946,11,0-17,Female,Public / Medicare
+PAT-00947,90,75+,Male,Private PPO
+PAT-00949,88,75+,Female,Private PPO
+PAT-00950,26,18-34,Male,Public / Medicare
+PAT-00951,9,0-17,Female,HMO
+PAT-00952,29,18-34,Male,Public / Medicare
+PAT-00953,57,55-74,Female,Private PPO
+PAT-00954,40,35-54,Female,Private PPO
+PAT-00955,73,55-74,Female,Private PPO
+PAT-00956,57,55-74,Female,Private PPO
+PAT-00957,37,35-54,Female,Public / Medicare
+PAT-00958,59,55-74,Male,Public / Medicare
+PAT-00959,90,75+,Female,Private PPO
+PAT-00960,38,35-54,Female,Private PPO
+PAT-00961,15,0-17,Male,Private PPO
+PAT-00962,38,35-54,Male,Private PPO
+PAT-00963,78,75+,Female,Private PPO
+PAT-00964,21,18-34,Male,Private PPO
+PAT-00965,88,75+,Female,HMO
+PAT-00966,55,55-74,Male,Private PPO
+PAT-00967,56,55-74,Female,Public / Medicare
+PAT-00968,30,18-34,Female,Self-Pay
+PAT-00969,85,75+,Male,Public / Medicare
+PAT-00970,4,0-17,Male,Public / Medicare
+PAT-00971,28,18-34,Female,HMO
+PAT-00972,39,35-54,Male,Self-Pay
+PAT-00973,44,35-54,Male,Private PPO
+PAT-00974,44,35-54,Other,Public / Medicare
+PAT-00976,21,18-34,Female,Private PPO
+PAT-00977,9,0-17,Male,Private PPO
+PAT-00978,53,35-54,Male,Public / Medicare
+PAT-00979,33,18-34,Female,Private PPO
+PAT-00980,53,35-54,Male,Private PPO
+PAT-00981,55,55-74,Female,Public / Medicare
+PAT-00982,65,55-74,Female,Public / Medicare
+PAT-00983,51,35-54,Male,Private PPO
+PAT-00984,60,55-74,Male,HMO
+PAT-00985,55,55-74,Female,Public / Medicare
+PAT-00986,61,55-74,Female,Self-Pay
+PAT-00987,57,55-74,Male,Public / Medicare
+PAT-00988,30,18-34,Male,Public / Medicare
+PAT-00989,23,18-34,Male,HMO
+PAT-00990,73,55-74,Female,Public / Medicare
+PAT-00991,32,18-34,Female,Public / Medicare
+PAT-00992,51,35-54,Male,Private PPO
+PAT-00993,19,18-34,Female,HMO
+PAT-00994,40,35-54,Female,Public / Medicare
+PAT-00995,49,35-54,Female,HMO
+PAT-00996,58,55-74,Female,Private PPO
+PAT-00997,49,35-54,Female,HMO
+PAT-00998,34,18-34,Male,Public / Medicare
+PAT-00999,89,75+,Male,Private PPO
+PAT-01000,48,35-54,Female,Public / Medicare
+PAT-01001,75,75+,Female,Private PPO
+PAT-01002,68,55-74,Female,Public / Medicare
+PAT-01003,52,35-54,Female,Self-Pay
+PAT-01004,82,75+,Male,HMO
+PAT-01005,12,0-17,Male,Private PPO
+PAT-01006,85,75+,Female,Self-Pay
+PAT-01007,79,75+,Male,Private PPO
+PAT-01008,47,35-54,Male,Public / Medicare
+PAT-01009,68,55-74,Female,Public / Medicare
+PAT-01010,48,35-54,Female,HMO
+PAT-01011,25,18-34,Female,HMO
+PAT-01012,74,55-74,Female,Private PPO
+PAT-01013,23,18-34,Male,HMO
+PAT-01014,29,18-34,Male,Self-Pay
+PAT-01015,48,35-54,Male,Public / Medicare
+PAT-01016,78,75+,Female,Public / Medicare
+PAT-01017,36,35-54,Male,Self-Pay
+PAT-01018,46,35-54,Male,Public / Medicare
+PAT-01019,4,0-17,Male,Public / Medicare
+PAT-01020,11,0-17,Female,Private PPO
+PAT-01021,6,0-17,Male,HMO
+PAT-01022,7,0-17,Female,HMO
+PAT-01023,80,75+,Male,Private PPO
+PAT-01024,78,75+,Female,HMO
+PAT-01025,76,75+,Female,Self-Pay
+PAT-01026,6,0-17,Female,Self-Pay
+PAT-01027,8,0-17,Male,Public / Medicare
+PAT-01028,26,18-34,Other,Private PPO
+PAT-01029,53,35-54,Female,Private PPO
+PAT-01030,31,18-34,Female,HMO
+PAT-01031,45,35-54,Male,HMO
+PAT-01032,16,0-17,Female,Private PPO
+PAT-01033,68,55-74,Female,Public / Medicare
+PAT-01034,29,18-34,Male,Private PPO
+PAT-01035,7,0-17,Female,Self-Pay
+PAT-01036,69,55-74,Female,HMO
+PAT-01037,84,75+,Male,Public / Medicare
+PAT-01038,2,0-17,Female,Private PPO
+PAT-01039,41,35-54,Female,Public / Medicare
+PAT-01040,77,75+,Female,Self-Pay
+PAT-01041,65,55-74,Male,Public / Medicare
+PAT-01042,79,75+,Female,Public / Medicare
+PAT-01043,39,35-54,Female,HMO
+PAT-01044,35,35-54,Female,Private PPO
+PAT-01045,66,55-74,Male,Public / Medicare
+PAT-01046,15,0-17,Male,Self-Pay
+PAT-01047,23,18-34,Male,Private PPO
+PAT-01048,56,55-74,Female,HMO
+PAT-01049,62,55-74,Female,Private PPO
+PAT-01051,47,35-54,Male,Private PPO
+PAT-01052,34,18-34,Female,Public / Medicare
+PAT-01053,47,35-54,Male,Self-Pay
+PAT-01054,89,75+,Male,HMO
+PAT-01055,8,0-17,Female,HMO
+PAT-01056,92,75+,Female,Private PPO
+PAT-01057,42,35-54,Female,Private PPO
+PAT-01058,72,55-74,Female,Private PPO
+PAT-01059,40,35-54,Male,Private PPO
+PAT-01060,29,18-34,Female,Private PPO
+PAT-01061,71,55-74,Female,Private PPO
+PAT-01062,64,55-74,Female,Private PPO
+PAT-01063,14,0-17,Female,Self-Pay
+PAT-01064,65,55-74,Female,HMO
+PAT-01065,70,55-74,Male,HMO
+PAT-01066,36,35-54,Male,Public / Medicare
+PAT-01067,86,75+,Female,Public / Medicare
+PAT-01068,59,55-74,Female,Private PPO
+PAT-01069,31,18-34,Male,Public / Medicare
+PAT-01070,1,0-17,Female,Public / Medicare
+PAT-01071,63,55-74,Female,Private PPO
+PAT-01072,20,18-34,Other,Public / Medicare
+PAT-01073,70,55-74,Male,HMO
+PAT-01074,49,35-54,Male,HMO
+PAT-01075,43,35-54,Male,Public / Medicare
+PAT-01076,16,0-17,Female,Private PPO
+PAT-01077,66,55-74,Female,Public / Medicare
+PAT-01078,16,0-17,Female,Private PPO
+PAT-01079,39,35-54,Female,HMO
+PAT-01080,77,75+,Male,HMO
+PAT-01081,85,75+,Female,Private PPO
+PAT-01082,92,75+,Female,Public / Medicare
+PAT-01083,89,75+,Male,HMO
+PAT-01084,52,35-54,Female,Public / Medicare
+PAT-01085,19,18-34,Female,Self-Pay
+PAT-01086,78,75+,Male,Private PPO
+PAT-01087,74,55-74,Female,Self-Pay
+PAT-01088,92,75+,Female,Self-Pay
+PAT-01090,14,0-17,Male,Public / Medicare
+PAT-01091,47,35-54,Female,Public / Medicare
+PAT-01092,42,35-54,Female,HMO
+PAT-01093,78,75+,Female,HMO
+PAT-01094,37,35-54,Female,HMO
+PAT-01095,31,18-34,Female,Self-Pay
+PAT-01096,8,0-17,Male,Private PPO
+PAT-01097,77,75+,Male,Public / Medicare
+PAT-01098,70,55-74,Female,HMO
+PAT-01099,4,0-17,Female,HMO
+PAT-01100,40,35-54,Male,Public / Medicare
+PAT-01101,45,35-54,Male,Public / Medicare
+PAT-01102,44,35-54,Female,Self-Pay
+PAT-01103,85,75+,Female,Public / Medicare
+PAT-01104,14,0-17,Male,Private PPO
+PAT-01107,23,18-34,Male,Private PPO
+PAT-01108,84,75+,Female,Public / Medicare
+PAT-01109,87,75+,Male,Private PPO
+PAT-01111,59,55-74,Female,Public / Medicare
+PAT-01112,22,18-34,Female,Public / Medicare
+PAT-01113,18,18-34,Female,Public / Medicare
+PAT-01114,27,18-34,Female,Private PPO
+PAT-01115,18,18-34,Male,Public / Medicare
+PAT-01116,46,35-54,Female,Public / Medicare
+PAT-01117,92,75+,Female,Private PPO
+PAT-01118,54,35-54,Female,Public / Medicare
+PAT-01119,67,55-74,Female,Public / Medicare
+PAT-01120,46,35-54,Female,HMO
+PAT-01121,2,0-17,Male,Self-Pay
+PAT-01122,8,0-17,Male,Public / Medicare
+PAT-01123,25,18-34,Female,Public / Medicare
+PAT-01124,23,18-34,Female,Private PPO
+PAT-01125,78,75+,Female,Private PPO
+PAT-01126,78,75+,Female,Private PPO
+PAT-01127,79,75+,Female,Public / Medicare
+PAT-01128,59,55-74,Female,Private PPO
+PAT-01129,52,35-54,Male,Public / Medicare
+PAT-01130,60,55-74,Female,Public / Medicare
+PAT-01131,38,35-54,Male,Public / Medicare
+PAT-01132,62,55-74,Male,HMO
+PAT-01133,74,55-74,Female,Public / Medicare
+PAT-01134,71,55-74,Male,HMO
+PAT-01135,57,55-74,Male,Public / Medicare
+PAT-01136,6,0-17,Female,Self-Pay
+PAT-01137,67,55-74,Female,Public / Medicare
+PAT-01138,34,18-34,Male,Self-Pay
+PAT-01139,69,55-74,Female,Private PPO
+PAT-01140,50,35-54,Female,Private PPO
+PAT-01141,82,75+,Female,Public / Medicare
+PAT-01142,32,18-34,Male,Public / Medicare
+PAT-01143,86,75+,Female,Private PPO
+PAT-01144,78,75+,Male,Private PPO
+PAT-01145,31,18-34,Male,Private PPO
+PAT-01146,45,35-54,Male,Private PPO
+PAT-01147,49,35-54,Male,Private PPO
+PAT-01148,71,55-74,Female,Private PPO
+PAT-01149,64,55-74,Male,HMO
+PAT-01150,79,75+,Female,Private PPO
+PAT-01151,35,35-54,Male,Public / Medicare
+PAT-01152,47,35-54,Male,Private PPO
+PAT-01153,40,35-54,Male,Public / Medicare
+PAT-01154,84,75+,Other,Private PPO
+PAT-01155,29,18-34,Female,Private PPO
+PAT-01156,55,55-74,Male,Private PPO
+PAT-01157,12,0-17,Male,HMO
+PAT-01158,79,75+,Female,HMO
+PAT-01159,36,35-54,Male,Private PPO
+PAT-01160,32,18-34,Female,HMO
+PAT-01161,54,35-54,Male,Public / Medicare
+PAT-01162,46,35-54,Male,Public / Medicare
+PAT-01163,79,75+,Male,Private PPO
+PAT-01164,49,35-54,Female,HMO
+PAT-01165,48,35-54,Male,Private PPO
+PAT-01166,10,0-17,Female,Public / Medicare
+PAT-01167,3,0-17,Male,Private PPO
+PAT-01168,37,35-54,Male,Private PPO
+PAT-01169,92,75+,Female,Public / Medicare
+PAT-01170,85,75+,Male,Private PPO
+PAT-01171,58,55-74,Female,Public / Medicare
+PAT-01172,59,55-74,Female,Public / Medicare
+PAT-01173,37,35-54,Female,Self-Pay
+PAT-01174,17,0-17,Female,Self-Pay
+PAT-01175,1,0-17,Female,Public / Medicare
+PAT-01176,32,18-34,Female,Public / Medicare
+PAT-01177,30,18-34,Female,Private PPO
+PAT-01178,18,18-34,Female,Private PPO
+PAT-01179,24,18-34,Female,Public / Medicare
+PAT-01180,3,0-17,Male,Public / Medicare
+PAT-01181,56,55-74,Male,Private PPO
+PAT-01182,86,75+,Male,Public / Medicare
+PAT-01183,64,55-74,Male,Public / Medicare
+PAT-01184,42,35-54,Female,Public / Medicare
+PAT-01185,39,35-54,Male,Self-Pay
+PAT-01186,29,18-34,Female,Public / Medicare
+PAT-01187,14,0-17,Female,Private PPO
+PAT-01188,56,55-74,Female,Public / Medicare
+PAT-01189,53,35-54,Male,Public / Medicare
+PAT-01191,39,35-54,Male,Public / Medicare
+PAT-01192,26,18-34,Male,HMO
+PAT-01193,16,0-17,Female,Public / Medicare
+PAT-01194,65,55-74,Male,Public / Medicare
+PAT-01195,49,35-54,Female,Private PPO
+PAT-01196,59,55-74,Female,HMO
+PAT-01197,66,55-74,Male,Private PPO
+PAT-01198,91,75+,Male,Private PPO
+PAT-01201,81,75+,Male,Private PPO
+PAT-01202,44,35-54,Female,Private PPO
+PAT-01203,91,75+,Female,Public / Medicare
+PAT-01204,71,55-74,Female,Public / Medicare
+PAT-01205,60,55-74,Female,Private PPO
+PAT-01206,84,75+,Male,Public / Medicare
+PAT-01207,48,35-54,Female,Public / Medicare
+PAT-01208,67,55-74,Female,Private PPO
+PAT-01210,89,75+,Other,Private PPO
+PAT-01211,58,55-74,Female,Public / Medicare
+PAT-01212,72,55-74,Female,Private PPO
+PAT-01213,43,35-54,Female,Public / Medicare
+PAT-01214,80,75+,Female,Public / Medicare
+PAT-01215,7,0-17,Male,Self-Pay
+PAT-01216,11,0-17,Female,Private PPO
+PAT-01217,47,35-54,Male,Public / Medicare
+PAT-01218,68,55-74,Male,Private PPO
+PAT-01219,75,75+,Female,Public / Medicare
+PAT-01220,41,35-54,Male,Public / Medicare
+PAT-01221,60,55-74,Female,Private PPO
+PAT-01222,51,35-54,Female,Private PPO
+PAT-01223,89,75+,Male,HMO
+PAT-01224,61,55-74,Male,Public / Medicare
+PAT-01225,39,35-54,Female,HMO
+PAT-01226,90,75+,Male,Public / Medicare
+PAT-01227,10,0-17,Male,Public / Medicare
+PAT-01228,91,75+,Male,Private PPO
+PAT-01229,15,0-17,Male,Public / Medicare
+PAT-01231,76,75+,Female,Self-Pay
+PAT-01232,68,55-74,Female,Public / Medicare
+PAT-01233,90,75+,Male,Private PPO
+PAT-01234,69,55-74,Other,HMO
+PAT-01235,59,55-74,Female,HMO
+PAT-01236,32,18-34,Male,Public / Medicare
+PAT-01237,1,0-17,Male,Private PPO
+PAT-01238,12,0-17,Female,Public / Medicare
+PAT-01239,28,18-34,Female,Public / Medicare
+PAT-01240,4,0-17,Female,Public / Medicare
+PAT-01241,47,35-54,Female,Private PPO
+PAT-01242,72,55-74,Female,Private PPO
+PAT-01243,89,75+,Female,Public / Medicare
+PAT-01244,46,35-54,Male,Self-Pay
+PAT-01245,81,75+,Male,Public / Medicare
+PAT-01246,91,75+,Male,HMO
+PAT-01247,80,75+,Male,Self-Pay
+PAT-01248,43,35-54,Male,Public / Medicare
+PAT-01249,30,18-34,Male,Public / Medicare
+PAT-01250,90,75+,Male,HMO
+PAT-01251,23,18-34,Male,Private PPO
+PAT-01252,38,35-54,Female,Private PPO
+PAT-01253,7,0-17,Female,Public / Medicare
+PAT-01254,74,55-74,Female,Private PPO
+PAT-01255,60,55-74,Male,Public / Medicare
+PAT-01256,8,0-17,Male,Public / Medicare
+PAT-01257,21,18-34,Male,Public / Medicare
+PAT-01258,52,35-54,Male,Public / Medicare
+PAT-01259,50,35-54,Female,HMO
+PAT-01260,74,55-74,Male,Private PPO
+PAT-01261,25,18-34,Female,Private PPO
+PAT-01262,86,75+,Female,Public / Medicare
+PAT-01263,41,35-54,Male,Public / Medicare
+PAT-01264,76,75+,Female,Public / Medicare
+PAT-01267,6,0-17,Male,Private PPO
+PAT-01268,35,35-54,Female,Private PPO
+PAT-01269,88,75+,Female,Public / Medicare
+PAT-01270,5,0-17,Male,Private PPO
+PAT-01271,34,18-34,Female,HMO
+PAT-01272,11,0-17,Female,Public / Medicare
+PAT-01273,86,75+,Male,Public / Medicare
+PAT-01274,63,55-74,Male,Public / Medicare
+PAT-01276,66,55-74,Male,Public / Medicare
+PAT-01277,61,55-74,Male,Public / Medicare
+PAT-01278,72,55-74,Female,HMO
+PAT-01279,1,0-17,Female,Public / Medicare
+PAT-01280,80,75+,Female,Private PPO
+PAT-01281,69,55-74,Female,Private PPO
+PAT-01283,37,35-54,Female,Public / Medicare
+PAT-01284,74,55-74,Female,Private PPO
+PAT-01285,36,35-54,Female,Private PPO
+PAT-01286,5,0-17,Male,Self-Pay
+PAT-01287,84,75+,Female,Public / Medicare
+PAT-01288,22,18-34,Female,Public / Medicare
+PAT-01289,10,0-17,Male,Public / Medicare
+PAT-01290,58,55-74,Female,HMO
+PAT-01291,22,18-34,Female,HMO
+PAT-01292,79,75+,Male,Public / Medicare
+PAT-01293,41,35-54,Other,Public / Medicare
+PAT-01296,48,35-54,Male,Private PPO
+PAT-01297,25,18-34,Female,Public / Medicare
+PAT-01298,63,55-74,Male,HMO
+PAT-01299,49,35-54,Female,Public / Medicare
+PAT-01300,3,0-17,Male,Private PPO
+PAT-01301,70,55-74,Female,Self-Pay
+PAT-01302,37,35-54,Female,Public / Medicare
+PAT-01303,65,55-74,Female,Public / Medicare
+PAT-01304,83,75+,Male,Private PPO
+PAT-01305,57,55-74,Male,HMO
+PAT-01306,62,55-74,Male,HMO
+PAT-01307,24,18-34,Male,Public / Medicare
+PAT-01308,22,18-34,Male,Private PPO
+PAT-01309,39,35-54,Male,Public / Medicare
+PAT-01310,79,75+,Female,HMO
+PAT-01311,49,35-54,Male,Private PPO
+PAT-01312,33,18-34,Female,Private PPO
+PAT-01313,72,55-74,Male,Private PPO
+PAT-01314,79,75+,Male,Self-Pay
+PAT-01315,84,75+,Male,Public / Medicare
+PAT-01316,28,18-34,Male,Private PPO
+PAT-01317,66,55-74,Female,Private PPO
+PAT-01318,55,55-74,Male,Self-Pay
+PAT-01319,42,35-54,Male,Public / Medicare
+PAT-01320,37,35-54,Female,Public / Medicare
+PAT-01321,11,0-17,Female,Public / Medicare
+PAT-01322,26,18-34,Male,Private PPO
+PAT-01323,51,35-54,Male,Private PPO
+PAT-01324,82,75+,Female,Private PPO
+PAT-01325,80,75+,Female,Private PPO
+PAT-01326,18,18-34,Male,Public / Medicare
+PAT-01327,63,55-74,Female,Private PPO
+PAT-01328,8,0-17,Female,HMO
+PAT-01329,63,55-74,Male,Public / Medicare
+PAT-01330,32,18-34,Male,HMO
+PAT-01331,42,35-54,Male,Public / Medicare
+PAT-01332,67,55-74,Male,Private PPO
+PAT-01333,40,35-54,Male,Public / Medicare
+PAT-01334,75,75+,Female,Private PPO
+PAT-01335,50,35-54,Female,Private PPO
+PAT-01336,92,75+,Female,HMO
+PAT-01338,28,18-34,Male,Private PPO
+PAT-01339,72,55-74,Female,Self-Pay
+PAT-01340,38,35-54,Male,HMO
+PAT-01341,50,35-54,Male,Public / Medicare
+PAT-01342,13,0-17,Female,HMO
+PAT-01343,11,0-17,Female,HMO
+PAT-01344,53,35-54,Male,Public / Medicare
+PAT-01345,18,18-34,Male,Public / Medicare
+PAT-01346,92,75+,Female,Private PPO
+PAT-01347,79,75+,Male,Public / Medicare
+PAT-01348,65,55-74,Female,Public / Medicare
+PAT-01349,68,55-74,Female,Private PPO
+PAT-01350,55,55-74,Female,Public / Medicare
+PAT-01351,6,0-17,Female,Private PPO
+PAT-01352,37,35-54,Male,Public / Medicare
+PAT-01353,46,35-54,Female,Public / Medicare
+PAT-01354,85,75+,Male,Public / Medicare
+PAT-01355,21,18-34,Female,Public / Medicare
+PAT-01356,46,35-54,Female,Self-Pay
+PAT-01357,32,18-34,Male,Private PPO
+PAT-01358,13,0-17,Male,HMO
+PAT-01359,10,0-17,Female,Public / Medicare
+PAT-01360,34,18-34,Female,Private PPO
+PAT-01361,8,0-17,Female,Public / Medicare
+PAT-01362,7,0-17,Female,Private PPO
+PAT-01363,33,18-34,Male,Public / Medicare
+PAT-01364,19,18-34,Male,Self-Pay
+PAT-01365,52,35-54,Male,Public / Medicare
+PAT-01367,28,18-34,Male,Public / Medicare
+PAT-01368,42,35-54,Male,Public / Medicare
+PAT-01369,89,75+,Female,Private PPO
+PAT-01370,59,55-74,Female,Private PPO
+PAT-01371,82,75+,Female,Private PPO
+PAT-01372,32,18-34,Female,HMO
+PAT-01373,42,35-54,Female,HMO
+PAT-01374,39,35-54,Male,Public / Medicare
+PAT-01375,82,75+,Female,Public / Medicare
+PAT-01376,89,75+,Female,Public / Medicare
+PAT-01377,89,75+,Male,HMO
+PAT-01378,70,55-74,Male,Public / Medicare
+PAT-01379,47,35-54,Male,HMO
+PAT-01380,50,35-54,Male,Public / Medicare
+PAT-01381,91,75+,Male,Public / Medicare
+PAT-01382,27,18-34,Female,Public / Medicare
+PAT-01383,32,18-34,Other,Private PPO
+PAT-01384,83,75+,Female,Self-Pay
+PAT-01385,36,35-54,Male,Private PPO
+PAT-01386,22,18-34,Male,Public / Medicare
+PAT-01387,52,35-54,Male,Public / Medicare
+PAT-01388,30,18-34,Female,Public / Medicare
+PAT-01389,82,75+,Male,Public / Medicare
+PAT-01390,84,75+,Male,Private PPO
+PAT-01391,29,18-34,Male,Public / Medicare
+PAT-01392,49,35-54,Female,Public / Medicare
+PAT-01393,91,75+,Male,Private PPO
+PAT-01394,69,55-74,Male,Public / Medicare
+PAT-01395,20,18-34,Female,Public / Medicare
+PAT-01396,55,55-74,Female,HMO
+PAT-01397,58,55-74,Male,Public / Medicare
+PAT-01398,61,55-74,Female,Private PPO
+PAT-01399,3,0-17,Female,Private PPO
+PAT-01400,28,18-34,Male,Public / Medicare
+PAT-01402,23,18-34,Female,Public / Medicare
+PAT-01403,28,18-34,Male,HMO
+PAT-01404,30,18-34,Male,Public / Medicare
+PAT-01405,17,0-17,Male,Public / Medicare
+PAT-01406,15,0-17,Female,Public / Medicare
+PAT-01407,32,18-34,Female,Private PPO
+PAT-01408,81,75+,Male,Public / Medicare
+PAT-01409,1,0-17,Other,Public / Medicare
+PAT-01410,27,18-34,Female,Private PPO
+PAT-01411,6,0-17,Male,Public / Medicare
+PAT-01412,52,35-54,Female,HMO
+PAT-01413,24,18-34,Female,Public / Medicare
+PAT-01414,73,55-74,Male,Self-Pay
+PAT-01415,54,35-54,Female,HMO
+PAT-01416,73,55-74,Female,Private PPO
+PAT-01417,59,55-74,Male,Private PPO
+PAT-01418,41,35-54,Female,HMO
+PAT-01419,80,75+,Female,Public / Medicare
+PAT-01420,44,35-54,Male,Private PPO
+PAT-01421,88,75+,Female,HMO
+PAT-01422,92,75+,Male,Public / Medicare
+PAT-01423,55,55-74,Female,Private PPO
+PAT-01424,63,55-74,Female,Private PPO
+PAT-01425,24,18-34,Male,Public / Medicare
+PAT-01426,75,75+,Female,Private PPO
+PAT-01427,62,55-74,Female,Public / Medicare
+PAT-01428,84,75+,Female,Public / Medicare
+PAT-01429,25,18-34,Male,Public / Medicare
+PAT-01430,73,55-74,Male,Public / Medicare
+PAT-01431,44,35-54,Female,Public / Medicare
+PAT-01432,18,18-34,Male,Public / Medicare
+PAT-01433,16,0-17,Female,Public / Medicare
+PAT-01434,52,35-54,Female,HMO
+PAT-01435,30,18-34,Male,Private PPO
+PAT-01436,10,0-17,Male,HMO
+PAT-01437,40,35-54,Male,HMO
+PAT-01438,61,55-74,Female,Private PPO
+PAT-01439,30,18-34,Female,HMO
+PAT-01440,88,75+,Female,Public / Medicare
+PAT-01441,72,55-74,Female,Public / Medicare
+PAT-01442,48,35-54,Female,HMO
+PAT-01443,86,75+,Male,Public / Medicare
+PAT-01444,40,35-54,Other,Private PPO
+PAT-01445,13,0-17,Male,Self-Pay
+PAT-01446,4,0-17,Male,Public / Medicare
+PAT-01447,87,75+,Male,Public / Medicare
+PAT-01448,89,75+,Male,HMO
+PAT-01449,69,55-74,Female,Self-Pay
+PAT-01450,10,0-17,Female,HMO
+PAT-01451,28,18-34,Male,Public / Medicare
+PAT-01452,4,0-17,Male,HMO
+PAT-01453,5,0-17,Female,Private PPO
+PAT-01454,23,18-34,Male,Private PPO
+PAT-01455,53,35-54,Male,Public / Medicare
+PAT-01457,91,75+,Male,Private PPO
+PAT-01458,42,35-54,Female,Self-Pay
+PAT-01459,25,18-34,Male,Private PPO
+PAT-01460,48,35-54,Female,Private PPO
+PAT-01461,73,55-74,Female,Public / Medicare
+PAT-01462,29,18-34,Female,Private PPO
+PAT-01463,5,0-17,Female,HMO
+PAT-01464,5,0-17,Female,Public / Medicare
+PAT-01465,79,75+,Male,HMO
+PAT-01466,11,0-17,Male,Public / Medicare
+PAT-01467,59,55-74,Female,Private PPO
+PAT-01468,36,35-54,Male,HMO
+PAT-01469,72,55-74,Male,HMO
+PAT-01470,6,0-17,Male,Public / Medicare
+PAT-01471,83,75+,Male,Public / Medicare
+PAT-01472,65,55-74,Female,Public / Medicare
+PAT-01473,42,35-54,Female,Public / Medicare
+PAT-01474,20,18-34,Male,HMO
+PAT-01475,90,75+,Male,Private PPO
+PAT-01476,28,18-34,Female,Self-Pay
+PAT-01477,46,35-54,Male,Self-Pay
+PAT-01478,37,35-54,Male,Public / Medicare
+PAT-01479,22,18-34,Male,Public / Medicare
+PAT-01480,39,35-54,Female,Private PPO
+PAT-01481,14,0-17,Female,Private PPO
+PAT-01482,1,0-17,Male,Self-Pay
+PAT-01483,27,18-34,Female,Self-Pay
+PAT-01484,11,0-17,Male,Public / Medicare
+PAT-01485,39,35-54,Male,Self-Pay
+PAT-01486,80,75+,Male,Public / Medicare
+PAT-01487,15,0-17,Male,Self-Pay
+PAT-01488,1,0-17,Female,HMO
+PAT-01489,11,0-17,Female,Self-Pay
+PAT-01490,47,35-54,Female,HMO
+PAT-01491,26,18-34,Female,Private PPO
+PAT-01492,46,35-54,Male,HMO
+PAT-01493,3,0-17,Female,Public / Medicare
+PAT-01494,31,18-34,Female,Public / Medicare
+PAT-01495,38,35-54,Female,Public / Medicare
+PAT-01496,40,35-54,Female,Public / Medicare
+PAT-01497,51,35-54,Male,Self-Pay
+PAT-01498,72,55-74,Male,Private PPO
+PAT-01499,43,35-54,Female,Private PPO
+PAT-01500,78,75+,Female,Private PPO
+PAT-01501,49,35-54,Male,Private PPO
+PAT-01502,24,18-34,Male,Public / Medicare
+PAT-01503,22,18-34,Female,HMO
+PAT-01504,30,18-34,Female,Public / Medicare
+PAT-01505,55,55-74,Male,Public / Medicare
+PAT-01506,23,18-34,Female,Public / Medicare
+PAT-01507,85,75+,Male,Private PPO
+PAT-01508,45,35-54,Male,Public / Medicare
+PAT-01509,80,75+,Male,Private PPO
+PAT-01510,63,55-74,Female,Public / Medicare
+PAT-01511,31,18-34,Male,Public / Medicare
+PAT-01512,21,18-34,Male,Public / Medicare
+PAT-01513,69,55-74,Female,Public / Medicare
+PAT-01514,31,18-34,Female,Private PPO
+PAT-01515,23,18-34,Male,Private PPO
+PAT-01516,86,75+,Female,Public / Medicare
+PAT-01517,45,35-54,Female,Public / Medicare
+PAT-01518,5,0-17,Male,HMO
+PAT-01519,46,35-54,Female,Public / Medicare
+PAT-01520,43,35-54,Female,Public / Medicare
+PAT-01521,80,75+,Male,Private PPO
+PAT-01522,66,55-74,Female,Public / Medicare
+PAT-01523,18,18-34,Female,Public / Medicare
+PAT-01524,14,0-17,Female,HMO
+PAT-01525,56,55-74,Female,Public / Medicare
+PAT-01528,13,0-17,Female,HMO
+PAT-01529,2,0-17,Female,Private PPO
+PAT-01530,85,75+,Female,Private PPO
+PAT-01531,9,0-17,Female,Public / Medicare
+PAT-01532,1,0-17,Female,HMO
+PAT-01533,86,75+,Male,Public / Medicare
+PAT-01534,18,18-34,Female,Private PPO
+PAT-01535,76,75+,Male,Private PPO
+PAT-01536,3,0-17,Male,HMO
+PAT-01537,15,0-17,Male,Public / Medicare
+PAT-01539,65,55-74,Female,HMO
+PAT-01540,58,55-74,Female,Public / Medicare
+PAT-01541,44,35-54,Male,Private PPO
+PAT-01542,23,18-34,Female,HMO
+PAT-01543,9,0-17,Male,Private PPO
+PAT-01544,53,35-54,Male,Public / Medicare
+PAT-01545,22,18-34,Male,Public / Medicare
+PAT-01546,55,55-74,Male,Self-Pay
+PAT-01547,64,55-74,Male,Public / Medicare
+PAT-01548,79,75+,Female,Self-Pay
+PAT-01549,46,35-54,Female,Self-Pay
+PAT-01551,26,18-34,Female,HMO
+PAT-01552,79,75+,Male,Public / Medicare
+PAT-01553,50,35-54,Female,Public / Medicare
+PAT-01554,57,55-74,Female,Public / Medicare
+PAT-01556,15,0-17,Male,Private PPO
+PAT-01557,83,75+,Male,Public / Medicare
+PAT-01558,72,55-74,Female,Public / Medicare
+PAT-01559,92,75+,Male,HMO
+PAT-01560,79,75+,Male,Self-Pay
+PAT-01561,27,18-34,Male,Public / Medicare
+PAT-01562,24,18-34,Female,Private PPO
+PAT-01563,23,18-34,Female,Public / Medicare
+PAT-01564,85,75+,Female,Private PPO
+PAT-01565,52,35-54,Male,Public / Medicare
+PAT-01566,42,35-54,Female,Public / Medicare
+PAT-01567,90,75+,Male,Private PPO
+PAT-01568,56,55-74,Female,HMO
+PAT-01569,84,75+,Female,Public / Medicare
+PAT-01570,91,75+,Male,Self-Pay
+PAT-01571,8,0-17,Male,Public / Medicare
+PAT-01572,34,18-34,Male,Public / Medicare
+PAT-01573,68,55-74,Female,Private PPO
+PAT-01574,75,75+,Male,Public / Medicare
+PAT-01575,14,0-17,Male,Public / Medicare
+PAT-01576,30,18-34,Male,Private PPO
+PAT-01577,51,35-54,Male,Public / Medicare
+PAT-01578,74,55-74,Female,Private PPO
+PAT-01579,11,0-17,Female,Public / Medicare
+PAT-01580,56,55-74,Male,HMO
+PAT-01581,28,18-34,Male,HMO
+PAT-01582,20,18-34,Male,Private PPO
+PAT-01583,48,35-54,Female,Public / Medicare
+PAT-01584,39,35-54,Female,Public / Medicare
+PAT-01585,59,55-74,Male,HMO
+PAT-01586,30,18-34,Female,Public / Medicare
+PAT-01587,76,75+,Male,HMO
+PAT-01588,8,0-17,Female,Private PPO
+PAT-01589,80,75+,Male,Private PPO
+PAT-01590,3,0-17,Female,HMO
+PAT-01591,68,55-74,Female,Private PPO
+PAT-01592,32,18-34,Female,Public / Medicare
+PAT-01593,36,35-54,Female,Private PPO
+PAT-01594,2,0-17,Female,HMO
+PAT-01595,65,55-74,Male,Public / Medicare
+PAT-01596,16,0-17,Female,HMO
+PAT-01597,61,55-74,Male,Private PPO
+PAT-01598,67,55-74,Female,Public / Medicare
+PAT-01599,78,75+,Female,Private PPO
+PAT-01600,66,55-74,Male,HMO
+PAT-01601,28,18-34,Male,Private PPO
+PAT-01602,68,55-74,Female,Public / Medicare
+PAT-01603,76,75+,Female,HMO
+PAT-01604,30,18-34,Male,Public / Medicare
+PAT-01605,12,0-17,Male,Private PPO
+PAT-01606,82,75+,Male,Public / Medicare
+PAT-01607,14,0-17,Female,HMO
+PAT-01608,55,55-74,Female,Self-Pay
+PAT-01609,22,18-34,Male,Private PPO
+PAT-01610,12,0-17,Female,Public / Medicare
+PAT-01611,72,55-74,Female,Private PPO
+PAT-01612,14,0-17,Male,HMO
+PAT-01613,62,55-74,Female,Public / Medicare
+PAT-01614,64,55-74,Male,Private PPO
+PAT-01615,6,0-17,Male,Public / Medicare
+PAT-01616,16,0-17,Male,Private PPO
+PAT-01617,74,55-74,Female,Public / Medicare
+PAT-01618,47,35-54,Female,Self-Pay
+PAT-01619,12,0-17,Male,HMO
+PAT-01620,92,75+,Female,Private PPO
+PAT-01621,25,18-34,Male,Public / Medicare
+PAT-01622,1,0-17,Female,HMO
+PAT-01623,86,75+,Male,HMO
+PAT-01624,2,0-17,Male,Private PPO
+PAT-01625,51,35-54,Male,Private PPO
+PAT-01626,92,75+,Male,Private PPO
+PAT-01627,54,35-54,Other,Public / Medicare
+PAT-01628,54,35-54,Female,Public / Medicare
+PAT-01629,36,35-54,Female,Private PPO
+PAT-01630,12,0-17,Male,Public / Medicare
+PAT-01631,53,35-54,Male,Public / Medicare
+PAT-01632,83,75+,Male,HMO
+PAT-01633,9,0-17,Male,Private PPO
+PAT-01634,81,75+,Female,HMO
+PAT-01635,39,35-54,Male,HMO
+PAT-01637,16,0-17,Female,Public / Medicare
+PAT-01638,58,55-74,Male,HMO
+PAT-01639,17,0-17,Female,Private PPO
+PAT-01640,26,18-34,Female,Public / Medicare
+PAT-01641,67,55-74,Female,HMO
+PAT-01642,5,0-17,Female,HMO
+PAT-01643,42,35-54,Female,Public / Medicare
+PAT-01644,55,55-74,Female,HMO
+PAT-01645,13,0-17,Female,HMO
+PAT-01646,28,18-34,Male,Self-Pay
+PAT-01647,32,18-34,Female,HMO
+PAT-01648,62,55-74,Female,HMO
+PAT-01649,90,75+,Female,Public / Medicare
+PAT-01650,77,75+,Female,HMO
+PAT-01651,18,18-34,Female,Public / Medicare
+PAT-01652,2,0-17,Female,Private PPO
+PAT-01653,5,0-17,Male,Private PPO
+PAT-01654,55,55-74,Female,Private PPO
+PAT-01655,15,0-17,Male,Private PPO
+PAT-01656,22,18-34,Male,Public / Medicare
+PAT-01657,78,75+,Male,Public / Medicare
+PAT-01658,81,75+,Female,HMO
+PAT-01659,78,75+,Female,HMO
+PAT-01660,24,18-34,Female,HMO
+PAT-01661,58,55-74,Female,Private PPO
+PAT-01662,57,55-74,Male,Public / Medicare
+PAT-01663,18,18-34,Male,Public / Medicare
+PAT-01664,51,35-54,Female,Public / Medicare
+PAT-01665,49,35-54,Female,Public / Medicare
+PAT-01666,37,35-54,Female,HMO
+PAT-01667,70,55-74,Female,Private PPO
+PAT-01668,63,55-74,Male,Public / Medicare
+PAT-01669,50,35-54,Male,Public / Medicare
+PAT-01670,67,55-74,Female,Public / Medicare
+PAT-01671,71,55-74,Male,Public / Medicare
+PAT-01672,53,35-54,Male,Public / Medicare
+PAT-01673,25,18-34,Female,Private PPO
+PAT-01674,70,55-74,Male,Public / Medicare
+PAT-01675,67,55-74,Male,Self-Pay
+PAT-01676,91,75+,Female,HMO
+PAT-01677,14,0-17,Female,Public / Medicare
+PAT-01679,86,75+,Female,Public / Medicare
+PAT-01680,48,35-54,Male,Public / Medicare
+PAT-01681,87,75+,Male,Private PPO
+PAT-01682,2,0-17,Female,Public / Medicare
+PAT-01683,4,0-17,Male,Public / Medicare
+PAT-01684,74,55-74,Male,Public / Medicare
+PAT-01685,33,18-34,Male,Public / Medicare
+PAT-01686,48,35-54,Other,Private PPO
+PAT-01687,40,35-54,Male,Public / Medicare
+PAT-01688,38,35-54,Male,Public / Medicare
+PAT-01689,87,75+,Female,Private PPO
+PAT-01690,9,0-17,Female,Public / Medicare
+PAT-01691,72,55-74,Male,Private PPO
+PAT-01692,82,75+,Female,Private PPO
+PAT-01693,61,55-74,Male,Public / Medicare
+PAT-01694,37,35-54,Male,Public / Medicare
+PAT-01695,15,0-17,Male,Public / Medicare
+PAT-01696,63,55-74,Male,Public / Medicare
+PAT-01697,44,35-54,Female,Public / Medicare
+PAT-01698,14,0-17,Female,Public / Medicare
+PAT-01699,34,18-34,Female,Private PPO
+PAT-01700,89,75+,Female,Private PPO
+PAT-01701,25,18-34,Female,Public / Medicare
+PAT-01702,17,0-17,Female,Public / Medicare
+PAT-01703,63,55-74,Male,Public / Medicare
+PAT-01704,19,18-34,Female,Private PPO
+PAT-01705,85,75+,Male,HMO
+PAT-01706,80,75+,Male,Public / Medicare
+PAT-01707,91,75+,Female,Private PPO
+PAT-01708,84,75+,Male,Public / Medicare
+PAT-01709,23,18-34,Female,Public / Medicare
+PAT-01710,20,18-34,Male,Public / Medicare
+PAT-01711,32,18-34,Female,Public / Medicare
+PAT-01712,44,35-54,Female,Public / Medicare
+PAT-01713,81,75+,Female,HMO
+PAT-01714,68,55-74,Female,Private PPO
+PAT-01715,60,55-74,Female,HMO
+PAT-01716,81,75+,Female,HMO
+PAT-01717,60,55-74,Male,Public / Medicare
+PAT-01718,35,35-54,Female,Private PPO
+PAT-01719,38,35-54,Male,HMO
+PAT-01720,48,35-54,Female,HMO
+PAT-01721,9,0-17,Female,Public / Medicare
+PAT-01722,69,55-74,Male,Public / Medicare
+PAT-01723,61,55-74,Female,HMO
+PAT-01724,68,55-74,Male,Private PPO
+PAT-01725,50,35-54,Male,Public / Medicare
+PAT-01726,73,55-74,Male,Public / Medicare
+PAT-01727,88,75+,Male,Public / Medicare
+PAT-01728,53,35-54,Female,Private PPO
+PAT-01729,41,35-54,Male,Private PPO
+PAT-01730,10,0-17,Female,Public / Medicare
+PAT-01731,72,55-74,Female,Public / Medicare
+PAT-01732,84,75+,Male,HMO
+PAT-01733,65,55-74,Male,Public / Medicare
+PAT-01734,80,75+,Male,Public / Medicare
+PAT-01735,80,75+,Female,Public / Medicare
+PAT-01736,74,55-74,Female,Public / Medicare
+PAT-01737,47,35-54,Male,Private PPO
+PAT-01738,10,0-17,Male,Private PPO
+PAT-01739,1,0-17,Male,Self-Pay
+PAT-01740,19,18-34,Male,Public / Medicare
+PAT-01741,40,35-54,Male,Private PPO
+PAT-01742,69,55-74,Female,Private PPO
+PAT-01743,42,35-54,Female,Public / Medicare
+PAT-01744,3,0-17,Male,Public / Medicare
+PAT-01745,20,18-34,Male,Private PPO
+PAT-01746,91,75+,Male,Public / Medicare
+PAT-01747,91,75+,Male,Public / Medicare
+PAT-01748,35,35-54,Male,HMO
+PAT-01750,67,55-74,Female,Public / Medicare
+PAT-01751,86,75+,Male,Public / Medicare
+PAT-01752,82,75+,Female,Private PPO
+PAT-01753,58,55-74,Female,Public / Medicare
+PAT-01754,37,35-54,Female,HMO
+PAT-01755,58,55-74,Female,HMO
+PAT-01756,30,18-34,Female,Public / Medicare
+PAT-01757,33,18-34,Female,Private PPO
+PAT-01758,57,55-74,Female,Public / Medicare
+PAT-01759,53,35-54,Male,Public / Medicare
+PAT-01760,54,35-54,Female,Private PPO
+PAT-01761,36,35-54,Male,Public / Medicare
+PAT-01762,38,35-54,Female,Public / Medicare
+PAT-01763,1,0-17,Male,Self-Pay
+PAT-01764,56,55-74,Female,Public / Medicare
+PAT-01765,53,35-54,Female,Private PPO
+PAT-01766,87,75+,Male,Private PPO
+PAT-01767,47,35-54,Female,Private PPO
+PAT-01768,44,35-54,Male,Public / Medicare
+PAT-01769,7,0-17,Male,Public / Medicare
+PAT-01770,19,18-34,Female,HMO
+PAT-01771,32,18-34,Male,Public / Medicare
+PAT-01772,35,35-54,Male,Private PPO
+PAT-01773,34,18-34,Female,Public / Medicare
+PAT-01774,37,35-54,Female,Private PPO
+PAT-01775,71,55-74,Male,Public / Medicare
+PAT-01776,13,0-17,Male,Public / Medicare
+PAT-01777,31,18-34,Male,Public / Medicare
+PAT-01778,15,0-17,Female,HMO
+PAT-01779,29,18-34,Male,Public / Medicare
+PAT-01780,63,55-74,Female,Self-Pay
+PAT-01781,5,0-17,Male,Private PPO
+PAT-01783,3,0-17,Male,Self-Pay
+PAT-01784,88,75+,Female,Private PPO
+PAT-01785,67,55-74,Male,Public / Medicare
+PAT-01786,23,18-34,Male,HMO
+PAT-01787,19,18-34,Female,Private PPO
+PAT-01789,44,35-54,Male,Private PPO
+PAT-01790,70,55-74,Female,Public / Medicare
+PAT-01791,54,35-54,Male,HMO
+PAT-01792,82,75+,Female,Public / Medicare
+PAT-01793,32,18-34,Male,HMO
+PAT-01794,26,18-34,Male,Public / Medicare
+PAT-01795,44,35-54,Male,Self-Pay
+PAT-01796,19,18-34,Female,Public / Medicare
+PAT-01797,90,75+,Female,Private PPO
+PAT-01798,18,18-34,Male,Public / Medicare
+PAT-01799,45,35-54,Male,HMO
+PAT-01800,49,35-54,Male,Self-Pay
+PAT-01801,6,0-17,Male,Public / Medicare
+PAT-01802,44,35-54,Male,Public / Medicare
+PAT-01803,42,35-54,Female,Private PPO
+PAT-01804,24,18-34,Male,Private PPO
+PAT-01805,12,0-17,Male,Private PPO
+PAT-01806,5,0-17,Male,Public / Medicare
+PAT-01807,1,0-17,Female,Public / Medicare
+PAT-01808,45,35-54,Female,Private PPO
+PAT-01809,9,0-17,Male,Public / Medicare
+PAT-01810,89,75+,Male,HMO
+PAT-01811,23,18-34,Female,HMO
+PAT-01812,61,55-74,Male,Private PPO
+PAT-01813,62,55-74,Female,Public / Medicare
+PAT-01814,46,35-54,Male,Public / Medicare
+PAT-01815,82,75+,Male,Public / Medicare
+PAT-01816,11,0-17,Female,Public / Medicare
+PAT-01817,22,18-34,Male,Private PPO
+PAT-01818,24,18-34,Female,HMO
+PAT-01819,13,0-17,Female,HMO
+PAT-01820,28,18-34,Female,HMO
+PAT-01821,29,18-34,Male,HMO
+PAT-01822,71,55-74,Male,Private PPO
+PAT-01823,28,18-34,Female,HMO
+PAT-01824,81,75+,Male,Public / Medicare
+PAT-01825,72,55-74,Male,Self-Pay
+PAT-01826,83,75+,Female,Self-Pay
+PAT-01827,10,0-17,Male,Public / Medicare
+PAT-01828,91,75+,Male,Public / Medicare
+PAT-01829,57,55-74,Female,Private PPO
+PAT-01830,91,75+,Male,HMO
+PAT-01831,33,18-34,Male,HMO
+PAT-01832,88,75+,Male,Private PPO
+PAT-01833,55,55-74,Male,Private PPO
+PAT-01834,7,0-17,Male,HMO
+PAT-01835,38,35-54,Male,Public / Medicare
+PAT-01836,13,0-17,Female,Private PPO
+PAT-01837,87,75+,Female,Public / Medicare
+PAT-01838,29,18-34,Male,Public / Medicare
+PAT-01839,21,18-34,Female,Private PPO
+PAT-01840,51,35-54,Female,Private PPO
+PAT-01841,40,35-54,Female,Public / Medicare
+PAT-01842,9,0-17,Male,Public / Medicare
+PAT-01843,76,75+,Female,Public / Medicare
+PAT-01844,78,75+,Female,Self-Pay
+PAT-01845,69,55-74,Male,Private PPO
+PAT-01846,57,55-74,Female,Private PPO
+PAT-01847,38,35-54,Female,HMO
+PAT-01848,50,35-54,Female,Public / Medicare
+PAT-01849,48,35-54,Female,Public / Medicare
+PAT-01850,16,0-17,Female,Public / Medicare
+PAT-01851,8,0-17,Male,Public / Medicare
+PAT-01852,24,18-34,Female,Public / Medicare
+PAT-01853,42,35-54,Female,Public / Medicare
+PAT-01854,15,0-17,Female,HMO
+PAT-01855,10,0-17,Male,Self-Pay
+PAT-01856,79,75+,Male,Self-Pay
+PAT-01857,35,35-54,Female,Private PPO
+PAT-01858,54,35-54,Female,HMO
+PAT-01859,49,35-54,Male,Private PPO
+PAT-01860,68,55-74,Male,Private PPO
+PAT-01861,69,55-74,Female,HMO
+PAT-01862,28,18-34,Male,Public / Medicare
+PAT-01863,79,75+,Male,Public / Medicare
+PAT-01864,35,35-54,Male,HMO
+PAT-01865,77,75+,Female,HMO
+PAT-01866,38,35-54,Female,Public / Medicare
+PAT-01867,11,0-17,Male,Public / Medicare
+PAT-01868,70,55-74,Male,Self-Pay
+PAT-01869,3,0-17,Female,Self-Pay
+PAT-01870,72,55-74,Male,Public / Medicare
+PAT-01871,4,0-17,Female,Private PPO
+PAT-01872,20,18-34,Male,HMO
+PAT-01873,56,55-74,Female,Public / Medicare
+PAT-01874,87,75+,Male,Private PPO
+PAT-01875,38,35-54,Male,HMO
+PAT-01876,12,0-17,Male,Self-Pay
+PAT-01877,22,18-34,Male,Public / Medicare
+PAT-01878,83,75+,Female,Public / Medicare
+PAT-01879,67,55-74,Female,Public / Medicare
+PAT-01880,10,0-17,Male,Private PPO
+PAT-01881,36,35-54,Male,Public / Medicare
+PAT-01882,25,18-34,Female,Public / Medicare
+PAT-01883,17,0-17,Male,Private PPO
+PAT-01884,78,75+,Female,Private PPO
+PAT-01885,57,55-74,Male,Private PPO
+PAT-01886,17,0-17,Male,HMO
+PAT-01888,39,35-54,Female,Self-Pay
+PAT-01889,6,0-17,Female,HMO
+PAT-01890,42,35-54,Female,Public / Medicare
+PAT-01891,18,18-34,Male,Private PPO
+PAT-01892,23,18-34,Female,Private PPO
+PAT-01893,81,75+,Female,Private PPO
+PAT-01894,66,55-74,Female,Public / Medicare
+PAT-01895,13,0-17,Male,Private PPO
+PAT-01896,79,75+,Male,Public / Medicare
+PAT-01897,53,35-54,Male,HMO
+PAT-01898,81,75+,Male,Private PPO
+PAT-01899,69,55-74,Female,Self-Pay
+PAT-01900,32,18-34,Male,Private PPO
+PAT-01901,50,35-54,Female,Public / Medicare
+PAT-01902,49,35-54,Male,Private PPO
+PAT-01903,67,55-74,Male,Public / Medicare
+PAT-01904,23,18-34,Male,HMO
+PAT-01905,31,18-34,Female,Public / Medicare
+PAT-01906,23,18-34,Male,Private PPO
+PAT-01907,28,18-34,Female,Public / Medicare
+PAT-01908,15,0-17,Male,Public / Medicare
+PAT-01909,4,0-17,Female,HMO
+PAT-01910,87,75+,Male,HMO
+PAT-01911,7,0-17,Male,Self-Pay
+PAT-01912,82,75+,Female,Private PPO
+PAT-01913,1,0-17,Female,Public / Medicare
+PAT-01914,72,55-74,Female,Private PPO
+PAT-01915,31,18-34,Female,Public / Medicare
+PAT-01916,48,35-54,Female,Private PPO
+PAT-01917,26,18-34,Female,Private PPO
+PAT-01918,46,35-54,Male,Public / Medicare
+PAT-01919,42,35-54,Female,Private PPO
+PAT-01920,49,35-54,Female,Private PPO
+PAT-01921,37,35-54,Male,Public / Medicare
+PAT-01922,50,35-54,Female,Private PPO
+PAT-01923,76,75+,Female,Public / Medicare
+PAT-01924,40,35-54,Female,Private PPO
+PAT-01925,34,18-34,Female,HMO
+PAT-01926,13,0-17,Female,Private PPO
+PAT-01927,34,18-34,Male,Private PPO
+PAT-01928,12,0-17,Female,Public / Medicare
+PAT-01929,17,0-17,Male,Public / Medicare
+PAT-01930,88,75+,Male,HMO
+PAT-01931,9,0-17,Male,Public / Medicare
+PAT-01932,45,35-54,Male,Public / Medicare
+PAT-01933,77,75+,Male,Public / Medicare
+PAT-01934,88,75+,Female,Public / Medicare
+PAT-01935,14,0-17,Female,Public / Medicare
+PAT-01936,16,0-17,Male,Public / Medicare
+PAT-01937,35,35-54,Male,HMO
+PAT-01938,52,35-54,Male,Private PPO
+PAT-01939,89,75+,Other,Private PPO
+PAT-01941,16,0-17,Female,HMO
+PAT-01942,24,18-34,Male,Public / Medicare
+PAT-01943,81,75+,Female,Private PPO
+PAT-01945,35,35-54,Male,HMO
+PAT-01946,11,0-17,Male,Private PPO
+PAT-01947,15,0-17,Female,Private PPO
+PAT-01948,85,75+,Female,Public / Medicare
+PAT-01949,1,0-17,Male,Private PPO
+PAT-01950,30,18-34,Male,Private PPO
+PAT-01951,85,75+,Female,Public / Medicare
+PAT-01952,56,55-74,Female,Private PPO
+PAT-01953,7,0-17,Female,Public / Medicare
+PAT-01954,43,35-54,Female,Public / Medicare
+PAT-01955,90,75+,Male,Public / Medicare
+PAT-01956,37,35-54,Female,Private PPO
+PAT-01957,49,35-54,Female,Self-Pay
+PAT-01958,49,35-54,Female,Private PPO
+PAT-01959,61,55-74,Male,HMO
+PAT-01960,18,18-34,Male,Public / Medicare
+PAT-01961,78,75+,Male,Public / Medicare
+PAT-01962,91,75+,Male,Public / Medicare
+PAT-01963,14,0-17,Male,HMO
+PAT-01964,76,75+,Male,Public / Medicare
+PAT-01965,76,75+,Male,Private PPO
+PAT-01966,69,55-74,Female,HMO
+PAT-01968,44,35-54,Male,Private PPO
+PAT-01970,15,0-17,Female,Private PPO
+PAT-01971,77,75+,Female,Public / Medicare
+PAT-01972,85,75+,Female,Private PPO
+PAT-01973,63,55-74,Female,Public / Medicare
+PAT-01974,32,18-34,Male,Private PPO
+PAT-01975,52,35-54,Female,Private PPO
+PAT-01977,86,75+,Male,Public / Medicare
+PAT-01978,32,18-34,Female,Private PPO
+PAT-01979,6,0-17,Female,Private PPO
+PAT-01980,74,55-74,Female,Private PPO
+PAT-01981,61,55-74,Female,Public / Medicare
+PAT-01982,58,55-74,Female,Self-Pay
+PAT-01983,5,0-17,Male,Private PPO
+PAT-01984,70,55-74,Female,Private PPO
+PAT-01985,59,55-74,Male,Public / Medicare
+PAT-01986,74,55-74,Female,Private PPO
+PAT-01987,77,75+,Other,HMO
+PAT-01988,20,18-34,Female,HMO
+PAT-01989,20,18-34,Male,HMO
+PAT-01990,85,75+,Male,Public / Medicare
+PAT-01991,49,35-54,Male,Public / Medicare
+PAT-01992,41,35-54,Male,Public / Medicare
+PAT-01993,27,18-34,Female,Private PPO
+PAT-01994,59,55-74,Female,Public / Medicare
+PAT-01995,70,55-74,Female,Public / Medicare
+PAT-01996,1,0-17,Male,Private PPO
+PAT-01997,51,35-54,Female,Public / Medicare
+PAT-01998,92,75+,Female,Private PPO
+PAT-01999,26,18-34,Male,Public / Medicare
+PAT-02000,26,18-34,Male,Private PPO
+PAT-02001,81,75+,Female,Private PPO
+PAT-02002,6,0-17,Female,Private PPO
+PAT-02003,37,35-54,Male,HMO
+PAT-02004,43,35-54,Male,Private PPO
+PAT-02005,74,55-74,Male,Public / Medicare
+PAT-02006,12,0-17,Female,Private PPO
+PAT-02007,40,35-54,Female,HMO
+PAT-02008,15,0-17,Male,Public / Medicare
+PAT-02009,73,55-74,Male,HMO
+PAT-02010,59,55-74,Male,Private PPO
+PAT-02011,46,35-54,Female,Public / Medicare
+PAT-02012,37,35-54,Female,Public / Medicare
+PAT-02013,15,0-17,Male,Public / Medicare
+PAT-02014,85,75+,Male,Public / Medicare
+PAT-02015,60,55-74,Female,Private PPO
+PAT-02016,30,18-34,Male,Private PPO
+PAT-02017,39,35-54,Female,Public / Medicare
+PAT-02018,67,55-74,Male,Private PPO
+PAT-02019,67,55-74,Female,Public / Medicare
+PAT-02020,43,35-54,Female,Private PPO
+PAT-02021,28,18-34,Female,HMO
+PAT-02022,61,55-74,Female,Public / Medicare
+PAT-02023,61,55-74,Female,Private PPO
+PAT-02024,56,55-74,Male,Public / Medicare
+PAT-02025,7,0-17,Male,Private PPO
+PAT-02026,44,35-54,Female,Private PPO
+PAT-02027,57,55-74,Female,Public / Medicare
+PAT-02028,88,75+,Female,Private PPO
+PAT-02029,49,35-54,Male,HMO
+PAT-02030,32,18-34,Male,HMO
+PAT-02031,52,35-54,Female,Private PPO
+PAT-02032,17,0-17,Female,Public / Medicare
+PAT-02033,9,0-17,Female,Public / Medicare
+PAT-02034,63,55-74,Male,Private PPO
+PAT-02035,91,75+,Male,Public / Medicare
+PAT-02036,78,75+,Male,Public / Medicare
+PAT-02037,54,35-54,Female,Public / Medicare
+PAT-02038,4,0-17,Male,Private PPO
+PAT-02039,91,75+,Female,Public / Medicare
+PAT-02040,42,35-54,Female,Public / Medicare
+PAT-02041,27,18-34,Female,Self-Pay
+PAT-02042,83,75+,Male,Private PPO
+PAT-02043,69,55-74,Male,Private PPO
+PAT-02044,69,55-74,Male,HMO
+PAT-02045,26,18-34,Male,Private PPO
+PAT-02046,92,75+,Female,Private PPO
+PAT-02047,42,35-54,Male,Public / Medicare
+PAT-02048,49,35-54,Female,Private PPO
+PAT-02049,70,55-74,Male,Public / Medicare
+PAT-02050,61,55-74,Female,Public / Medicare
+PAT-02051,16,0-17,Female,Public / Medicare
+PAT-02052,28,18-34,Female,Self-Pay
+PAT-02053,34,18-34,Male,Public / Medicare
+PAT-02054,88,75+,Female,Private PPO
+PAT-02055,66,55-74,Male,Private PPO
+PAT-02056,34,18-34,Female,Public / Medicare
+PAT-02057,68,55-74,Female,HMO
+PAT-02058,68,55-74,Male,Public / Medicare
+PAT-02059,37,35-54,Male,Public / Medicare
+PAT-02060,38,35-54,Male,Public / Medicare
+PAT-02061,83,75+,Male,Private PPO
+PAT-02062,52,35-54,Female,Public / Medicare
+PAT-02063,14,0-17,Female,Public / Medicare
+PAT-02064,67,55-74,Female,Self-Pay
+PAT-02065,55,55-74,Male,Self-Pay
+PAT-02066,47,35-54,Male,HMO
+PAT-02067,67,55-74,Male,Private PPO
+PAT-02068,84,75+,Male,Private PPO
+PAT-02069,31,18-34,Male,HMO
+PAT-02070,39,35-54,Male,Private PPO
+PAT-02071,18,18-34,Female,Private PPO
+PAT-02072,60,55-74,Female,Public / Medicare
+PAT-02073,38,35-54,Female,Private PPO
+PAT-02074,32,18-34,Other,Private PPO
+PAT-02075,65,55-74,Female,Public / Medicare
+PAT-02076,38,35-54,Male,Private PPO
+PAT-02077,43,35-54,Female,HMO
+PAT-02078,41,35-54,Female,Public / Medicare
+PAT-02079,24,18-34,Male,HMO
+PAT-02080,12,0-17,Female,Self-Pay
+PAT-02081,77,75+,Female,Public / Medicare
+PAT-02082,9,0-17,Male,Public / Medicare
+PAT-02083,30,18-34,Male,Private PPO
+PAT-02084,62,55-74,Male,Private PPO
+PAT-02085,13,0-17,Female,Private PPO
+PAT-02086,61,55-74,Male,Public / Medicare
+PAT-02087,68,55-74,Female,Public / Medicare
+PAT-02088,61,55-74,Male,Public / Medicare
+PAT-02089,29,18-34,Female,Self-Pay
+PAT-02091,82,75+,Male,HMO
+PAT-02092,31,18-34,Male,Public / Medicare
+PAT-02093,75,75+,Female,Private PPO
+PAT-02094,19,18-34,Female,Self-Pay
+PAT-02095,15,0-17,Male,HMO
+PAT-02096,72,55-74,Female,Self-Pay
+PAT-02097,87,75+,Male,Public / Medicare
+PAT-02098,80,75+,Female,Private PPO
+PAT-02099,70,55-74,Female,HMO
+PAT-02100,23,18-34,Female,Private PPO
+PAT-02101,85,75+,Female,Public / Medicare
+PAT-02103,16,0-17,Male,Private PPO
+PAT-02104,12,0-17,Female,Private PPO
+PAT-02105,81,75+,Female,Public / Medicare
+PAT-02106,26,18-34,Male,Public / Medicare
+PAT-02107,71,55-74,Male,Public / Medicare
+PAT-02109,26,18-34,Female,Private PPO
+PAT-02110,27,18-34,Female,Private PPO
+PAT-02111,26,18-34,Female,Private PPO
+PAT-02112,63,55-74,Female,HMO
+PAT-02113,85,75+,Female,Public / Medicare
+PAT-02114,84,75+,Female,Private PPO
+PAT-02115,69,55-74,Female,Public / Medicare
+PAT-02116,19,18-34,Female,Public / Medicare
+PAT-02117,89,75+,Female,Public / Medicare
+PAT-02118,50,35-54,Female,Self-Pay
+PAT-02119,51,35-54,Female,HMO
+PAT-02120,65,55-74,Female,Private PPO
+PAT-02121,71,55-74,Other,HMO
+PAT-02122,88,75+,Male,Private PPO
+PAT-02123,54,35-54,Male,Public / Medicare
+PAT-02124,57,55-74,Male,Private PPO
+PAT-02126,24,18-34,Female,HMO
+PAT-02127,29,18-34,Female,Private PPO
+PAT-02128,58,55-74,Female,Public / Medicare
+PAT-02129,6,0-17,Female,Private PPO
+PAT-02130,30,18-34,Male,Public / Medicare
+PAT-02131,67,55-74,Female,Public / Medicare
+PAT-02132,90,75+,Male,Self-Pay
+PAT-02133,48,35-54,Female,Private PPO
+PAT-02134,37,35-54,Male,Public / Medicare
+PAT-02135,41,35-54,Male,Public / Medicare
+PAT-02136,64,55-74,Male,Private PPO
+PAT-02137,51,35-54,Male,HMO
+PAT-02138,3,0-17,Female,Public / Medicare
+PAT-02139,50,35-54,Male,Public / Medicare
+PAT-02140,37,35-54,Female,HMO
+PAT-02141,65,55-74,Female,Private PPO
+PAT-02142,81,75+,Male,HMO
+PAT-02143,89,75+,Female,Public / Medicare
+PAT-02144,57,55-74,Female,Public / Medicare
+PAT-02145,34,18-34,Female,Public / Medicare
+PAT-02146,41,35-54,Male,Public / Medicare
+PAT-02147,17,0-17,Female,HMO
+PAT-02148,87,75+,Female,Private PPO
+PAT-02149,78,75+,Male,Public / Medicare
+PAT-02150,79,75+,Female,Public / Medicare
+PAT-02151,31,18-34,Male,Private PPO
+PAT-02152,30,18-34,Male,Private PPO
+PAT-02153,79,75+,Female,Public / Medicare
+PAT-02154,51,35-54,Female,Public / Medicare
+PAT-02155,65,55-74,Male,Private PPO
+PAT-02156,46,35-54,Female,Public / Medicare
+PAT-02157,41,35-54,Male,Public / Medicare
+PAT-02158,59,55-74,Female,Public / Medicare
+PAT-02159,75,75+,Male,HMO
+PAT-02160,31,18-34,Female,Public / Medicare
+PAT-02161,75,75+,Female,Private PPO
+PAT-02162,23,18-34,Female,HMO
+PAT-02163,38,35-54,Female,Private PPO
+PAT-02164,84,75+,Male,Public / Medicare
+PAT-02165,88,75+,Female,Self-Pay
+PAT-02166,85,75+,Male,Public / Medicare
+PAT-02167,30,18-34,Female,Self-Pay
+PAT-02168,78,75+,Male,Public / Medicare
+PAT-02169,87,75+,Male,Private PPO
+PAT-02170,90,75+,Male,Private PPO
+PAT-02171,2,0-17,Male,Private PPO
+PAT-02172,69,55-74,Female,Public / Medicare
+PAT-02173,92,75+,Male,HMO
+PAT-02174,71,55-74,Female,Public / Medicare
+PAT-02175,22,18-34,Female,Public / Medicare
+PAT-02176,71,55-74,Female,HMO
+PAT-02177,10,0-17,Male,Public / Medicare
+PAT-02178,45,35-54,Female,Public / Medicare
+PAT-02179,58,55-74,Male,Self-Pay
+PAT-02180,42,35-54,Female,Public / Medicare
+PAT-02181,65,55-74,Female,Public / Medicare
+PAT-02182,23,18-34,Female,Public / Medicare
+PAT-02183,56,55-74,Female,Public / Medicare
+PAT-02184,60,55-74,Male,Public / Medicare
+PAT-02185,59,55-74,Female,Private PPO
+PAT-02186,27,18-34,Female,Public / Medicare
+PAT-02187,29,18-34,Female,Private PPO
+PAT-02188,24,18-34,Female,HMO
+PAT-02189,43,35-54,Male,HMO
+PAT-02190,54,35-54,Male,Public / Medicare
+PAT-02191,34,18-34,Male,HMO
+PAT-02192,38,35-54,Female,HMO
+PAT-02193,27,18-34,Female,Public / Medicare
+PAT-02194,21,18-34,Male,Private PPO
+PAT-02195,61,55-74,Female,Private PPO
+PAT-02196,76,75+,Female,Public / Medicare
+PAT-02197,27,18-34,Female,Private PPO
+PAT-02198,80,75+,Female,Public / Medicare
+PAT-02200,16,0-17,Male,Public / Medicare
+PAT-02201,34,18-34,Female,Private PPO
+PAT-02202,1,0-17,Female,Public / Medicare
+PAT-02204,31,18-34,Female,HMO
+PAT-02205,42,35-54,Female,HMO
+PAT-02206,74,55-74,Male,Public / Medicare
+PAT-02207,13,0-17,Male,Public / Medicare
+PAT-02208,78,75+,Female,Public / Medicare
+PAT-02209,22,18-34,Male,HMO
+PAT-02210,13,0-17,Male,Public / Medicare
+PAT-02211,65,55-74,Male,Public / Medicare
+PAT-02212,72,55-74,Male,Private PPO
+PAT-02213,56,55-74,Male,Public / Medicare
+PAT-02214,11,0-17,Female,HMO
+PAT-02215,11,0-17,Male,Self-Pay
+PAT-02216,36,35-54,Female,Private PPO
+PAT-02218,92,75+,Male,Public / Medicare
+PAT-02219,27,18-34,Male,Private PPO
+PAT-02220,18,18-34,Female,Private PPO
+PAT-02221,88,75+,Female,HMO
+PAT-02222,15,0-17,Male,Public / Medicare
+PAT-02223,3,0-17,Female,Private PPO
+PAT-02225,37,35-54,Female,Public / Medicare
+PAT-02226,58,55-74,Male,Public / Medicare
+PAT-02228,86,75+,Female,Private PPO
+PAT-02229,27,18-34,Female,Public / Medicare
+PAT-02230,91,75+,Female,Public / Medicare
+PAT-02231,59,55-74,Male,Self-Pay
+PAT-02232,7,0-17,Other,Private PPO
+PAT-02233,87,75+,Female,Private PPO
+PAT-02235,55,55-74,Female,Public / Medicare
+PAT-02236,73,55-74,Male,HMO
+PAT-02237,23,18-34,Male,HMO
+PAT-02238,25,18-34,Female,Public / Medicare
+PAT-02239,44,35-54,Male,Public / Medicare
+PAT-02240,82,75+,Female,HMO
+PAT-02241,21,18-34,Female,Private PPO
+PAT-02243,42,35-54,Female,Public / Medicare
+PAT-02244,11,0-17,Female,Private PPO
+PAT-02245,66,55-74,Female,HMO
+PAT-02246,77,75+,Male,Private PPO
+PAT-02247,53,35-54,Female,Public / Medicare
+PAT-02248,17,0-17,Female,Public / Medicare
+PAT-02249,15,0-17,Female,Public / Medicare
+PAT-02250,39,35-54,Male,Public / Medicare
+PAT-02251,47,35-54,Female,Public / Medicare
+PAT-02252,51,35-54,Male,HMO
+PAT-02253,23,18-34,Female,Private PPO
+PAT-02254,47,35-54,Male,Private PPO
+PAT-02255,28,18-34,Female,Private PPO
+PAT-02256,64,55-74,Female,Private PPO
+PAT-02257,74,55-74,Male,Public / Medicare
+PAT-02258,61,55-74,Male,Public / Medicare
+PAT-02259,1,0-17,Male,Public / Medicare
+PAT-02260,92,75+,Male,Public / Medicare
+PAT-02261,3,0-17,Male,Public / Medicare
+PAT-02262,92,75+,Female,Public / Medicare
+PAT-02263,3,0-17,Male,HMO
+PAT-02264,48,35-54,Male,Private PPO
+PAT-02265,10,0-17,Male,Public / Medicare
+PAT-02266,9,0-17,Female,Private PPO
+PAT-02267,63,55-74,Female,Self-Pay
+PAT-02268,67,55-74,Female,Private PPO
+PAT-02269,11,0-17,Male,Public / Medicare
+PAT-02270,90,75+,Male,Public / Medicare
+PAT-02271,30,18-34,Male,Self-Pay
+PAT-02272,30,18-34,Female,Public / Medicare
+PAT-02273,28,18-34,Male,HMO
+PAT-02274,43,35-54,Female,Public / Medicare
+PAT-02275,17,0-17,Female,Public / Medicare
+PAT-02276,40,35-54,Male,Self-Pay
+PAT-02277,20,18-34,Female,Private PPO
+PAT-02278,5,0-17,Male,Public / Medicare
+PAT-02279,34,18-34,Male,Public / Medicare
+PAT-02280,62,55-74,Male,Public / Medicare
+PAT-02281,71,55-74,Male,Public / Medicare
+PAT-02282,33,18-34,Female,Private PPO
+PAT-02283,30,18-34,Female,Private PPO
+PAT-02284,73,55-74,Male,HMO
+PAT-02285,63,55-74,Female,Public / Medicare
+PAT-02286,77,75+,Female,Public / Medicare
+PAT-02287,84,75+,Female,Self-Pay
+PAT-02288,76,75+,Female,Public / Medicare
+PAT-02289,87,75+,Female,Self-Pay
+PAT-02290,39,35-54,Female,Public / Medicare
+PAT-02291,37,35-54,Male,Private PPO
+PAT-02292,30,18-34,Male,Private PPO
+PAT-02293,22,18-34,Male,Public / Medicare
+PAT-02294,69,55-74,Male,Self-Pay
+PAT-02295,66,55-74,Female,Self-Pay
+PAT-02296,74,55-74,Female,Public / Medicare
+PAT-02297,16,0-17,Male,Self-Pay
+PAT-02298,46,35-54,Male,Private PPO
+PAT-02299,21,18-34,Other,Public / Medicare
+PAT-02300,83,75+,Female,Public / Medicare
+PAT-02301,25,18-34,Male,Public / Medicare
+PAT-02302,14,0-17,Male,Private PPO
+PAT-02303,53,35-54,Female,Private PPO
+PAT-02304,81,75+,Male,Self-Pay
+PAT-02305,85,75+,Female,Public / Medicare
+PAT-02306,9,0-17,Female,Public / Medicare
+PAT-02307,30,18-34,Female,Private PPO
+PAT-02308,15,0-17,Female,HMO
+PAT-02309,29,18-34,Female,Public / Medicare
+PAT-02310,50,35-54,Male,Private PPO
+PAT-02311,26,18-34,Male,HMO
+PAT-02312,7,0-17,Female,HMO
+PAT-02313,47,35-54,Male,Private PPO
+PAT-02314,5,0-17,Male,Private PPO
+PAT-02315,21,18-34,Female,Private PPO
+PAT-02316,1,0-17,Male,Public / Medicare
+PAT-02317,8,0-17,Female,HMO
+PAT-02318,41,35-54,Female,HMO
+PAT-02319,79,75+,Female,HMO
+PAT-02320,72,55-74,Male,Public / Medicare
+PAT-02321,10,0-17,Male,Private PPO
+PAT-02322,4,0-17,Female,HMO
+PAT-02323,32,18-34,Female,Public / Medicare
+PAT-02324,61,55-74,Female,Private PPO
+PAT-02325,69,55-74,Female,Private PPO
+PAT-02326,76,75+,Female,Public / Medicare
+PAT-02327,32,18-34,Male,Public / Medicare
+PAT-02328,16,0-17,Female,Private PPO
+PAT-02329,3,0-17,Female,Public / Medicare
+PAT-02330,14,0-17,Female,Public / Medicare
+PAT-02331,6,0-17,Female,Public / Medicare
+PAT-02332,80,75+,Male,Public / Medicare
+PAT-02333,25,18-34,Female,Public / Medicare
+PAT-02335,51,35-54,Female,Public / Medicare
+PAT-02336,50,35-54,Male,Private PPO
+PAT-02337,42,35-54,Male,Public / Medicare
+PAT-02338,76,75+,Male,Private PPO
+PAT-02339,4,0-17,Female,Public / Medicare
+PAT-02340,9,0-17,Male,Public / Medicare
+PAT-02341,39,35-54,Male,Public / Medicare
+PAT-02342,37,35-54,Male,Private PPO
+PAT-02343,51,35-54,Female,Public / Medicare
+PAT-02344,68,55-74,Male,Public / Medicare
+PAT-02345,55,55-74,Female,Self-Pay
+PAT-02346,24,18-34,Male,Self-Pay
+PAT-02347,31,18-34,Female,Public / Medicare
+PAT-02348,70,55-74,Female,HMO
+PAT-02349,19,18-34,Female,Public / Medicare
+PAT-02350,47,35-54,Male,HMO
+PAT-02351,50,35-54,Female,Public / Medicare
+PAT-02352,70,55-74,Male,Self-Pay
+PAT-02353,66,55-74,Male,HMO
+PAT-02354,43,35-54,Female,Private PPO
+PAT-02355,29,18-34,Female,Private PPO
+PAT-02356,34,18-34,Female,Public / Medicare
+PAT-02357,38,35-54,Male,Public / Medicare
+PAT-02358,21,18-34,Male,Public / Medicare
+PAT-02359,58,55-74,Female,Private PPO
+PAT-02360,20,18-34,Female,Private PPO
+PAT-02361,60,55-74,Female,Private PPO
+PAT-02362,70,55-74,Male,Public / Medicare
+PAT-02363,89,75+,Female,Public / Medicare
+PAT-02364,11,0-17,Male,Private PPO
+PAT-02365,70,55-74,Female,Private PPO
+PAT-02366,8,0-17,Female,Public / Medicare
+PAT-02367,32,18-34,Female,HMO
+PAT-02368,17,0-17,Male,HMO
+PAT-02369,15,0-17,Female,HMO
+PAT-02370,17,0-17,Male,Public / Medicare
+PAT-02371,5,0-17,Female,Self-Pay
+PAT-02372,76,75+,Female,Public / Medicare
+PAT-02373,6,0-17,Male,Private PPO
+PAT-02374,37,35-54,Female,Private PPO
+PAT-02375,65,55-74,Female,Self-Pay
+PAT-02376,92,75+,Female,Public / Medicare
+PAT-02377,79,75+,Male,Public / Medicare
+PAT-02378,13,0-17,Female,Public / Medicare
+PAT-02379,91,75+,Female,Public / Medicare
+PAT-02380,61,55-74,Male,Public / Medicare
+PAT-02381,17,0-17,Male,Private PPO
+PAT-02382,42,35-54,Male,Private PPO
+PAT-02383,85,75+,Male,HMO
+PAT-02384,37,35-54,Male,Public / Medicare
+PAT-02385,17,0-17,Male,Public / Medicare
+PAT-02386,81,75+,Female,HMO
+PAT-02387,88,75+,Male,Public / Medicare
+PAT-02388,90,75+,Female,Self-Pay
+PAT-02389,88,75+,Male,Private PPO
+PAT-02390,81,75+,Female,Public / Medicare
+PAT-02391,42,35-54,Female,Self-Pay
+PAT-02392,18,18-34,Male,Public / Medicare
+PAT-02393,57,55-74,Male,Public / Medicare
+PAT-02394,21,18-34,Female,Private PPO
+PAT-02395,44,35-54,Male,HMO
+PAT-02396,61,55-74,Female,Private PPO
+PAT-02397,88,75+,Male,Public / Medicare
+PAT-02398,27,18-34,Other,Self-Pay
+PAT-02399,24,18-34,Female,Self-Pay
+PAT-02400,68,55-74,Male,Public / Medicare

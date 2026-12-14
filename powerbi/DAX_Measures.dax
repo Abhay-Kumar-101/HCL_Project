@@ -1,0 +1,130 @@
+// ============================================================================
+// Power BI DAX Measures — Hospital Admissions & Bed Occupancy Dashboard
+// Model Tables:
+//   DIM_DATE, DIM_DEPARTMENT, DIM_BED, DIM_PATIENT,
+//   FACT_ADMISSIONS, FACT_DAILY_BED_OCCUPANCY
+// ============================================================================
+
+// --- 1. Volume & Throughput KPIs ---
+Total Admissions =
+DISTINCTCOUNT( FACT_ADMISSIONS[admission_id] )
+
+Completed Discharges =
+CALCULATE(
+    DISTINCTCOUNT( FACT_ADMISSIONS[admission_id] ),
+    FACT_ADMISSIONS[missing_discharge_flag] = 0
+)
+
+Active Open Stays =
+CALCULATE(
+    DISTINCTCOUNT( FACT_ADMISSIONS[admission_id] ),
+    FACT_ADMISSIONS[stay_status] = "Active / Open"
+)
+
+Same-Day Discharges =
+CALCULATE(
+    DISTINCTCOUNT( FACT_ADMISSIONS[admission_id] ),
+    FACT_ADMISSIONS[same_day_discharge_flag] = 1
+)
+
+Same-Day Discharge Rate % =
+DIVIDE( [Same-Day Discharges], [Completed Discharges], 0 )
+
+// --- 2. Length of Stay (ALOS) KPIs ---
+ALOS (Calendar Days) =
+CALCULATE(
+    AVERAGE( FACT_ADMISSIONS[los_calendar_days] ),
+    FACT_ADMISSIONS[missing_discharge_flag] = 0
+)
+
+ALOS (Effective Bed-Days) =
+CALCULATE(
+    AVERAGE( FACT_ADMISSIONS[effective_bed_days] ),
+    FACT_ADMISSIONS[missing_discharge_flag] = 0
+)
+
+Median LOS (Hours) =
+CALCULATE(
+    MEDIAN( FACT_ADMISSIONS[los_hours] ),
+    FACT_ADMISSIONS[missing_discharge_flag] = 0
+)
+
+// --- 3. Bed Capacity & Occupancy KPIs (Daily Census Grain) ---
+Occupied Bed-Days =
+SUM( FACT_DAILY_BED_OCCUPANCY[occupied_beds] )
+
+Available Bed-Days =
+SUM( FACT_DAILY_BED_OCCUPANCY[licensed_beds] )
+
+Bed Occupancy % =
+DIVIDE( [Occupied Bed-Days], [Available Bed-Days], 0 )
+
+Licensed Beds =
+SUM( DIM_DEPARTMENT[licensed_beds] )
+
+Bed Turnover Rate =
+DIVIDE( [Completed Discharges], [Licensed Beds], 0 )
+
+// --- 4. Peak-Load Identification Measures (>= 85% & >= 90%) ---
+Hospital Daily Occupancy % =
+DIVIDE(
+    SUM( FACT_DAILY_BED_OCCUPANCY[occupied_beds] ),
+    SUM( FACT_DAILY_BED_OCCUPANCY[licensed_beds] ),
+    0
+)
+
+Peak-Load Days (>=85%) =
+COUNTROWS(
+    FILTER(
+        VALUES( DIM_DATE[full_date] ),
+        [Hospital Daily Occupancy %] >= 0.85
+    )
+)
+
+Critical-Load Days (>=90%) =
+COUNTROWS(
+    FILTER(
+        VALUES( DIM_DATE[full_date] ),
+        [Hospital Daily Occupancy %] >= 0.90
+    )
+)
+
+Max Daily Occupancy % =
+MAXX(
+    VALUES( DIM_DATE[full_date] ),
+    [Hospital Daily Occupancy %]
+)
+
+Occupancy Status Band =
+VAR occ = [Bed Occupancy %]
+RETURN
+SWITCH(
+    TRUE(),
+    occ >= 0.90, "Critical (>=90%)",
+    occ >= 0.85, "High Stress (85-89.9%)",
+    occ >= 0.70, "Optimal (70-84.9%)",
+    "Underutilized (<70%)"
+)
+
+Occupancy Color Hex =
+VAR occ = [Bed Occupancy %]
+RETURN
+SWITCH(
+    TRUE(),
+    occ >= 0.90, "#DC2626",
+    occ >= 0.85, "#EA580C",
+    "#0D9488"
+)
+
+// --- 5. Data-Quality Audit Measures ---
+Patient Overlaps Flagged =
+CALCULATE(
+    COUNTROWS( FACT_ADMISSIONS ),
+    FACT_ADMISSIONS[patient_overlap_flag] = 1
+)
+
+Bed Overlaps Resolved =
+CALCULATE(
+    COUNTROWS( FACT_ADMISSIONS ),
+    FACT_ADMISSIONS[bed_reassigned_flag] = 1
+)

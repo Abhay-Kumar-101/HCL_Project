@@ -1,0 +1,7 @@
+department_id,department_name,licensed_beds,wing_location,target_occupancy_pct
+DEPT-CARD,Cardiology,30,East Wing - Floor 3,80.0
+DEPT-GMED,General Medicine,45,Central Tower - Floor 2,82.0
+DEPT-ORTH,Orthopedics,30,West Wing - Floor 4,75.0
+DEPT-PEDI,Pediatrics,25,South Pavilion - Floor 2,72.0
+DEPT-ICU,ICU / Critical Care,20,Central Tower - Floor 5,85.0
+DEPT-EMER,Emergency & Trauma,30,Ground Floor - Acute Bay,78.0

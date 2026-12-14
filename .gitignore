@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# SQLite generated database (regenerated via sql/sqlite_runner.py)
+data/processed/hospital_analytics.db
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

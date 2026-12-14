@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hospital Admissions &amp; Bed Occupancy Dashboard</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Hospital Admissions &amp; Bed Occupancy Dashboard</h1>
+      <p>H1 2026 Clinical Operations Analytics &bull; 180 Licensed Beds &bull; Python + Oracle SQL + Power BI Parity</p>
+    </div>
+    <div class="tabs">
+      <button class="tab-btn active" onclick="switchTab('overview', this)">Occupancy &amp; Drill-Down</button>
+      <button class="tab-btn" onclick="switchTab('audit', this)">20-Patient Audit &amp; Data Quality</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- Slicers -->
+    <div class="slicers">
+      <div class="slicer-group">
+        <label for="deptSlicer">Department Slicer</label>
+        <select id="deptSlicer" onchange="refreshDashboard()">
+          <option value="All">All Departments (180 Beds)</option>
+        </select>
+      </div>
+      <div class="slicer-group">
+        <label for="monthSlicer">Month Slicer</label>
+        <select id="monthSlicer" onchange="refreshDashboard()">
+          <option value="All">All Months (Jan–Jun 2026)</option>
+        </select>
+      </div>
+      <div class="slicer-group">
+        <label for="admTypeSlicer">Admission Type</label>
+        <select id="admTypeSlicer" onchange="refreshDashboard()">
+          <option value="All">All Admission Types</option>
+        </select>
+      </div>
+      <div class="slicer-group">
+        <label for="bedTypeSlicer">Drill-Down: Bed Type</label>
+        <select id="bedTypeSlicer" onchange="refreshDashboard()">
+          <option value="All">All Bed Types</option>
+        </select>
+      </div>
+      <button class="reset-btn" onclick="resetSlicers()">Reset Slicers</button>
+    </div>
+
+    <!-- Tab 1: Overview & Drill-Down -->
+    <div id="tab-overview">
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <div class="grid-2">
+        <div class="panel col-12">
+          <div class="panel-header">
+            <div>
+              <h3 class="panel-title">Daily Bed Occupancy % &amp; Peak-Load Day Identification</h3>
+              <span class="panel-sub">Red/orange markers highlight Peak-Load Days (&ge; 85% High Stress, &ge; 90% Critical Capacity)</span>
+            </div>
+          </div>
+          <div id="dailyChart" style="height: 330px;"></div>
+        </div>
+
+        <div class="panel col-7">
+          <div class="panel-header">
+            <div>
+              <h3 class="panel-title">Department Occupancy % vs Average Length of Stay (ALOS)</h3>
+              <span class="panel-sub">Click any department bar to slice &amp; drill down into its bed types and stays</span>
+            </div>
+          </div>
+          <div id="deptChart" style="height: 320px;"></div>
+        </div>
+
+        <div class="panel col-5">
+          <div class="panel-header">
+            <div>
+              <h3 class="panel-title">Monthly Occupancy %, Admissions &amp; Same-Day Discharges</h3>
+              <span class="panel-sub">Click a month bar to filter the dashboard to that month</span>
+            </div>
+          </div>
+          <div id="monthChart" style="height: 320px;"></div>
+        </div>
+
+        <div class="panel col-6">
+          <div class="panel-header">
+            <div>
+              <h3 class="panel-title">Drill-Down Level 1: Bed Type Breakdown</h3>
+              <span class="panel-sub">Click a bed type row to filter patient admissions on the right</span>
+            </div>
+          </div>
+          <div class="scroll-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Bed Type</th>
+                  <th>Admissions</th>
+                  <th>Eff. Bed-Days</th>
+                  <th>ALOS (Cal)</th>
+                  <th>Same-Day</th>
+                </tr>
+              </thead>
+              <tbody id="bedBreakdownBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel col-6">
+          <div class="panel-header">
+            <div>
+              <h3 class="panel-title">Top Peak-Load Days (&ge; 85% Capacity)</h3>
+              <span class="panel-sub">Dates requiring surge staffing or overflow bed activation</span>
+            </div>
+          </div>
+          <div class="scroll-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Occupied</th>
+                  <th>Licensed</th>
+                  <th>Occupancy %</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="peakDaysBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel col-12">
+          <div class="panel-header">
+            <div>
+              <h3 class="panel-title">Drill-Down Level 2: Patient Admission Records (Latest 80 Matching Slicers)</h3>
+              <span class="panel-sub">Shows edge-case flags: Same-Day Discharge, Active/Open Stay, Patient Overlap, Bed Reassigned</span>
+            </div>
+            <input
+              type="text"
+              id="patientSearch"
+              class="search-input"
+              placeholder="Filter by Admission ID, Patient ID, or Diagnosis..."
+              oninput="filterPatientTable()"
+            />
+          </div>
+          <div class="scroll-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Admission ID</th>
+                  <th>Patient ID</th>
+                  <th>Department</th>
+                  <th>Bed (Type)</th>
+                  <th>Type</th>
+                  <th>Diagnosis</th>
+                  <th>Admitted</th>
+                  <th>Discharged</th>
+                  <th>Cal LOS</th>
+                  <th>Eff Days</th>
+                  <th>Status / Edge Flags</th>
+                </tr>
+              </thead>
+              <tbody id="patientDetailBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 2: 20-Patient Audit & Data Quality -->
+    <div id="tab-audit" class="hidden">
+      <div class="kpi-grid" id="dqGrid"></div>
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3 class="panel-title">Manual 20-Patient Length-of-Stay (LOS) Verification Table</h3>
+            <span class="panel-sub">Cross-verified across raw mixed date formats, Python ETL, and Oracle/SQLite SQL views</span>
+          </div>
+        </div>
+        <div class="scroll-table" style="max-height: 540px;">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Admission ID</th>
+                <th>Patient ID</th>
+                <th>Department</th>
+                <th>Raw Admission</th>
+                <th>Raw Discharge</th>
+                <th>Status</th>
+                <th>Cal LOS</th>
+                <th>Eff Bed-Days</th>
+                <th>Hours</th>
+                <th>Audit Verification Note</th>
+              </tr>
+            </thead>
+            <tbody id="verif20Body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let initializedFilters = false;
+
+    function switchTab(tab, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-overview').classList.toggle('hidden', tab !== 'overview');
+      document.getElementById('tab-audit').classList.toggle('hidden', tab !== 'audit');
+    }
+
+    function resetSlicers() {
+      document.getElementById('deptSlicer').value = 'All';
+      document.getElementById('monthSlicer').value = 'All';
+      document.getElementById('admTypeSlicer').value = 'All';
+      document.getElementById('bedTypeSlicer').value = 'All';
+      refreshDashboard();
+    }
+
+    function occPill(pct) {
+      if (pct >= 90) return `<span class="pill pill-crit">Critical (&ge;90%)</span>`;
+      if (pct >= 85) return `<span class="pill pill-warn">High Stress (85-89.9%)</span>`;
+      return `<span class="pill pill-ok">Optimal (&lt;85%)</span>`;
+    }
+
+    async function refreshDashboard() {
+      const dept = document.getElementById('deptSlicer').value;
+      const month = document.getElementById('monthSlicer').value;
+      const admType = document.getElementById('admTypeSlicer').value;
+      const bedType = document.getElementById('bedTypeSlicer').value;
+
+      const params = new URLSearchParams({ department: dept, month, admission_type: admType, bed_type: bedType });
+      const res = await fetch(`/api/dashboard?${params.toString()}`);
+      const data = await res.json();
+
+      if (!initializedFilters) {
+        const deptSel = document.getElementById('deptSlicer');
+        data.filters.departments.forEach(d => deptSel.add(new Option(d, d)));
+        const monthSel = document.getElementById('monthSlicer');
+        data.filters.months.forEach(m => monthSel.add(new Option(m, m)));
+        const admSel = document.getElementById('admTypeSlicer');
+        data.filters.admission_types.forEach(a => admSel.add(new Option(a, a)));
+        initializedFilters = true;
+      }
+
+      // Sync bedType options cleanly
+      const bedSel = document.getElementById('bedTypeSlicer');
+      const prevBed = bedSel.value;
+      bedSel.innerHTML = '<option value="All">All Bed Types</option>';
+      data.filters.bed_types.forEach(b => bedSel.add(new Option(b, b)));
+      if (data.filters.bed_types.includes(prevBed)) bedSel.value = prevBed;
+
+      renderKpis(data.kpis);
+      renderDailyChart(data.daily_series);
+      renderDeptChart(data.department_comparison);
+      renderMonthChart(data.monthly_trend);
+      renderBedBreakdown(data.bed_type_drilldown);
+      renderPeakDays(data.peak_load_table);
+      renderPatientDetail(data.patient_detail);
+      renderAuditTab(data.dq_summary, data.verif_20);
+    }
+
+    function renderKpis(k) {
+      document.getElementById('kpiGrid').innerHTML = `
+        <div class="kpi-card">
+          <div class="kpi-label">Bed Occupancy %</div>
+          <div class="kpi-value" style="color:${k.occupancy_pct >= 90 ? '#dc2626' : k.occupancy_pct >= 85 ? '#ea580c' : '#0d9488'}">${k.occupancy_pct}%</div>
+          <div class="kpi-sub">${k.occupied_bed_days.toLocaleString()} / ${k.available_bed_days.toLocaleString()} bed-days &bull; ${occPill(k.occupancy_pct)}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Total Admissions</div>
+          <div class="kpi-value">${k.total_admissions.toLocaleString()}</div>
+          <div class="kpi-sub">${k.completed_discharges.toLocaleString()} discharged &bull; ${k.active_open_stays} active open</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Average Length of Stay</div>
+          <div class="kpi-value">${k.alos_calendar_days} d</div>
+          <div class="kpi-sub">${k.alos_effective_bed_days} eff. bed-days (same-day = 1)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Peak-Load Days (&ge;85%)</div>
+          <div class="kpi-value" style="color:#ea580c">${k.peak_load_days}</div>
+          <div class="kpi-sub">${k.critical_load_days} critical (&ge;90%) &bull; Max ${k.max_occupancy_pct}% (${k.max_occupancy_date})</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Same-Day Discharges</div>
+          <div class="kpi-value">${k.same_day_discharges.toLocaleString()}</div>
+          <div class="kpi-sub">${k.same_day_rate_pct}% of completed discharges</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Bed Turnover Rate</div>
+          <div class="kpi-value">${k.bed_turnover_rate}x</div>
+          <div class="kpi-sub">Discharges per bed (${k.licensed_beds} licensed beds)</div>
+        </div>
+      `;
+    }
+
+    function renderDailyChart(rows) {
+      const dates = rows.map(r => r.stay_date);
+      const occ = rows.map(r => r.occupancy_pct);
+      const colors = rows.map(r => r.occupancy_pct >= 90 ? '#dc2626' : r.occupancy_pct >= 85 ? '#ea580c' : '#0d9488');
+
+      const traceLine = {
+        x: dates,
+        y: occ,
+        type: 'scatter',
+        mode: 'lines+markers',
+        name: 'Daily Occupancy %',
+        line: { color: '#0d9488', width: 2 },
+        marker: { color: colors, size: rows.map(r => r.occupancy_pct >= 85 ? 7 : 4) },
+        text: rows.map(r => `${r.stay_date}<br>${r.occupied_beds}/${r.licensed_beds} beds (${r.occupancy_pct}%)`),
+        hoverinfo: 'text',
+      };
+      const layout = {
+        margin: { t: 15, r: 20, b: 36, l: 48 },
+        yaxis: { title: 'Occupancy %', range: [45, 105] },
+        xaxis: { title: 'Date' },
+        shapes: [
+          { type: 'line', xref: 'paper', x0: 0, x1: 1, y0: 85, y1: 85, line: { color: '#ea580c', width: 1.5, dash: 'dash' } },
+          { type: 'line', xref: 'paper', x0: 0, x1: 1, y0: 90, y1: 90, line: { color: '#dc2626', width: 1.5, dash: 'dot' } }
+        ],
+        annotations: [
+          { xref: 'paper', x: 0.01, y: 86.2, text: '85% High Stress', showarrow: false, font: { color: '#ea580c', size: 11 } },
+          { xref: 'paper', x: 0.01, y: 91.2, text: '90% Critical', showarrow: false, font: { color: '#dc2626', size: 11 } }
+        ]
+      };
+      Plotly.newPlot('dailyChart', [traceLine], layout, { responsive: true, displayModeBar: false });
+    }
+
+    function renderDeptChart(rows) {
+      const depts = rows.map(r => r.department_name);
+      const tOcc = {
+        x: depts,
+        y: rows.map(r => r.occupancy_pct),
+        type: 'bar',
+        name: 'Occupancy %',
+        marker: { color: rows.map(r => r.occupancy_pct >= 85 ? '#ea580c' : '#0d9488') },
+      };
+      const tAlos = {
+        x: depts,
+        y: rows.map(r => r.alos_calendar_days),
+        type: 'scatter',
+        mode: 'lines+markers',
+        name: 'ALOS (Days)',
+        yaxis: 'y2',
+        line: { color: '#2563eb', width: 2.5 },
+        marker: { size: 8 }
+      };
+      const layout = {
+        margin: { t: 15, r: 50, b: 60, l: 48 },
+        yaxis: { title: 'Occupancy %', range: [0, 105] },
+        yaxis2: { title: 'ALOS (Days)', overlaying: 'y', side: 'right', range: [0, 7] },
+        legend: { orientation: 'h', y: 1.12 }
+      };
+      Plotly.newPlot('deptChart', [tOcc, tAlos], layout, { responsive: true, displayModeBar: false });
+      document.getElementById('deptChart').on('plotly_click', ev => {
+        const clickedDept = ev.points[0].x;
+        const sel = document.getElementById('deptSlicer');
+        sel.value = (sel.value === clickedDept) ? 'All' : clickedDept;
+        refreshDashboard();
+      });
+    }
+
+    function renderMonthChart(rows) {
+      const months = rows.map(r => r.year_month);
+      const tAdm = {
+        x: months,
+        y: rows.map(r => r.admissions),
+        type: 'bar',
+        name: 'Admissions',
+        marker: { color: '#94a3b8' }
+      };
+      const tOcc = {
+        x: months,
+        y: rows.map(r => r.occupancy_pct),
+        type: 'scatter',
+        mode: 'lines+markers',
+        name: 'Occupancy %',
+        yaxis: 'y2',
+        line: { color: '#0d9488', width: 3 },
+        marker: { size: 8 }
+      };
+      const layout = {
+        margin: { t: 15, r: 50, b: 40, l: 50 },
+        yaxis: { title: 'Admissions' },
+        yaxis2: { title: 'Occupancy %', overlaying: 'y', side: 'right', range: [50, 100] },
+        legend: { orientation: 'h', y: 1.12 }
+      };
+      Plotly.newPlot('monthChart', [tAdm, tOcc], layout, { responsive: true, displayModeBar: false });
+      document.getElementById('monthChart').on('plotly_click', ev => {
+        const clickedMonth = ev.points[0].x;
+        const sel = document.getElementById('monthSlicer');
+        sel.value = (sel.value === clickedMonth) ? 'All' : clickedMonth;
+        refreshDashboard();
+      });
+    }
+
+    function renderBedBreakdown(rows) {
+      document.getElementById('bedBreakdownBody').innerHTML = rows.map(r => `
+        <tr class="clickable-row" onclick="toggleBedType('${r.bed_type}')">
+          <td><strong>${r.bed_type}</strong></td>
+          <td>${r.admissions.toLocaleString()}</td>
+          <td>${r.eff_bed_days.toLocaleString()}</td>
+          <td>${r.alos_calendar} d</td>
+          <td>${r.same_day}</td>
+        </tr>
+      `).join('');
+    }
+
+    function toggleBedType(bt) {
+      const sel = document.getElementById('bedTypeSlicer');
+      sel.value = (sel.value === bt) ? 'All' : bt;
+      refreshDashboard();
+    }
+
+    function renderPeakDays(rows) {
+      if (!rows.length) {
+        document.getElementById('peakDaysBody').innerHTML = `<tr><td colspan="5">No days &ge;85% in current selection.</td></tr>`;
+        return;
+      }
+      document.getElementById('peakDaysBody').innerHTML = rows.map(r => `
+        <tr>
+          <td><strong>${r.stay_date}</strong></td>
+          <td>${r.occupied_beds}</td>
+          <td>${r.licensed_beds}</td>
+          <td><strong>${r.occupancy_pct}%</strong></td>
+          <td>${occPill(r.occupancy_pct)}</td>
+        </tr>
+      `).join('');
+    }
+
+    let latestPatientRows = [];
+
+    function renderPatientDetail(rows) {
+      latestPatientRows = rows;
+      filterPatientTable();
+    }
+
+    function filterPatientTable() {
+      const q = (document.getElementById('patientSearch')?.value || '').trim().toLowerCase();
+      const filtered = q
+        ? latestPatientRows.filter(r =>
+            String(r.admission_id).toLowerCase().includes(q) ||
+            String(r.patient_id).toLowerCase().includes(q) ||
+            String(r.primary_diagnosis).toLowerCase().includes(q) ||
+            String(r.bed_id).toLowerCase().includes(q)
+          )
+        : latestPatientRows;
+
+      document.getElementById('patientDetailBody').innerHTML = filtered.map(r => {
+        const flags = [];
+        if (r.same_day_discharge_flag === 1) flags.push('<span class="pill pill-info">Same-Day</span>');
+        if (r.missing_discharge_flag === 1) flags.push(`<span class="pill pill-warn">${r.stay_status}</span>`);
+        if (r.patient_overlap_flag === 1) flags.push('<span class="pill pill-crit">Pat Overlap</span>');
+        if (r.bed_reassigned_flag === 1) flags.push('<span class="pill pill-warn">Bed Reassigned</span>');
+        if (!flags.length) flags.push('<span class="pill pill-ok">Discharged</span>');
+
+        return `
+          <tr>
+            <td><code>${r.admission_id}</code></td>
+            <td>${r.patient_id}</td>
+            <td>${r.department_name}</td>
+            <td>${r.bed_id} <span style="color:#64748b">(${r.bed_type})</span></td>
+            <td>${r.admission_type}</td>
+            <td>${r.primary_diagnosis}</td>
+            <td>${r.admission_dt}</td>
+            <td>${r.discharge_dt || '<em>Open / Imputed</em>'}</td>
+            <td>${r.los_calendar_days === '' ? 'NULL' : r.los_calendar_days + ' d'}</td>
+            <td>${r.effective_bed_days} d</td>
+            <td>${flags.join(' ')}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderAuditTab(dq, verif) {
+      document.getElementById('dqGrid').innerHTML = `
+        <div class="kpi-card"><div class="kpi-label">Raw Rows Ingested</div><div class="kpi-value">${dq.raw_rows.toLocaleString()}</div><div class="kpi-sub">${dq.duplicate_admission_ids_removed} duplicates removed &bull; ${dq.quarantined_invalid_rows} reversed dates quarantined</div></div>
+        <div class="kpi-card"><div class="kpi-label">Dept Names Normalized</div><div class="kpi-value">${dq.department_names_normalized.toLocaleString()}</div><div class="kpi-sub">Whitespace &amp; casing standardized</div></div>
+        <div class="kpi-card"><div class="kpi-label">Same-Day Discharges</div><div class="kpi-value">${dq.same_day_discharges.toLocaleString()}</div><div class="kpi-sub">0 calendar days &bull; 1 effective bed-day</div></div>
+        <div class="kpi-card"><div class="kpi-label">Missing Discharges</div><div class="kpi-value">${dq.missing_discharge_active_or_stale}</div><div class="kpi-sub">${dq.stale_missing_discharge_anomalies} stale anomalies median-imputed</div></div>
+        <div class="kpi-card"><div class="kpi-label">Overlaps Handled</div><div class="kpi-value">${dq.bed_level_overlaps_resolved + dq.patient_level_overlaps_flagged}</div><div class="kpi-sub">${dq.bed_level_overlaps_resolved} bed collisions resolved &bull; ${dq.patient_level_overlaps_flagged} patient overlaps flagged</div></div>
+        <div class="kpi-card"><div class="kpi-label">Python / SQL Parity</div><div class="kpi-value" style="color:#0d9488">${dq.parity_check_passed ? 'PASS' : 'FAIL'}</div><div class="kpi-sub">${dq.total_occupied_bed_days_daily_sum.toLocaleString()} == ${dq.total_occupied_bed_days_admission_sum.toLocaleString()} bed-days</div></div>
+      `;
+
+      document.getElementById('verif20Body').innerHTML = verif.map((r, i) => `
+        <tr>
+          <td>${i + 1}</td>
+          <td><code>${r.admission_id}</code></td>
+          <td>${r.patient_id}</td>
+          <td>${r.department_name}</td>
+          <td>${r.admission_dt_raw}</td>
+          <td>${r.discharge_dt_raw || '<em>(blank)</em>'}</td>
+          <td>${r.stay_status}</td>
+          <td>${r.los_calendar_days === '' ? 'NULL' : r.los_calendar_days}</td>
+          <td>${r.effective_bed_days}</td>
+          <td>${r.los_hours === '' ? 'NULL' : r.los_hours}</td>
+          <td>${r.verification_notes}</td>
+        </tr>
+      `).join('');
+    }
+
+    refreshDashboard();
+  </script>
+</body>
+</html>

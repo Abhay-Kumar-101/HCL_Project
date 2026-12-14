@@ -1,0 +1,110 @@
+-- ============================================================================
+-- Oracle Data Load Script (External Tables / Directory Object Pattern)
+-- Prerequisites:
+--   1. Place cleaned CSVs from data/processed/ into an Oracle directory path.
+--   2. Grant READ, WRITE on HOSP_DATA_DIR to the schema owner.
+--   3. Alternatively, use SQL*Loader with sqlldr_fact_admissions.ctl or
+--      Oracle SQL Developer CSV Import wizard targeting the star-schema tables.
+-- ============================================================================
+
+-- Example Directory Object (run as DBA / privileged user):
+-- CREATE OR REPLACE DIRECTORY HOSP_DATA_DIR AS '/opt/oracle/hospital_data/processed';
+-- GRANT READ, WRITE ON DIRECTORY HOSP_DATA_DIR TO HOSP_BI;
+
+-- Create External Staging Table for FACT_ADMISSIONS (CSV without header or SKIP 1)
+CREATE TABLE EXT_FACT_ADMISSIONS (
+    ADMISSION_ID                 VARCHAR2(20),
+    PATIENT_ID                   VARCHAR2(20),
+    DEPARTMENT_ID                VARCHAR2(20),
+    DEPARTMENT_NAME              VARCHAR2(60),
+    BED_ID                       VARCHAR2(20),
+    RAW_BED_ID                   VARCHAR2(20),
+    ADMISSION_DATE_KEY           NUMBER(8),
+    DISCHARGE_DATE_KEY           NUMBER(8),
+    ADMISSION_DT                 VARCHAR2(25),
+    DISCHARGE_DT                 VARCHAR2(25),
+    EFFECTIVE_DISCHARGE_DATE     VARCHAR2(15),
+    ADMISSION_TYPE               VARCHAR2(20),
+    PRIMARY_DIAGNOSIS            VARCHAR2(100),
+    STAY_STATUS                  VARCHAR2(35),
+    LOS_CALENDAR_DAYS            NUMBER(5),
+    LOS_HOURS                    NUMBER(8,2),
+    EFFECTIVE_BED_DAYS           NUMBER(5),
+    SAME_DAY_DISCHARGE_FLAG      NUMBER(1),
+    MISSING_DISCHARGE_FLAG       NUMBER(1),
+    STALE_MISSING_DISCHARGE_FLAG NUMBER(1),
+    PATIENT_OVERLAP_FLAG         NUMBER(1),
+    BED_OVERLAP_FLAG             NUMBER(1),
+    BED_REASSIGNED_FLAG          NUMBER(1)
+)
+ORGANIZATION EXTERNAL (
+    TYPE ORACLE_LOADER
+    DEFAULT DIRECTORY HOSP_DATA_DIR
+    ACCESS PARAMETERS (
+        RECORDS DELIMITED BY NEWLINE
+        SKIP 1
+        FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+        MISSING FIELD VALUES ARE NULL
+    )
+    LOCATION ('fact_admissions.csv')
+)
+REJECT LIMIT UNLIMITED;
+
+-- Idempotent MERGE load into FACT_ADMISSIONS
+MERGE INTO FACT_ADMISSIONS tgt
+USING (
+    SELECT
+        ADMISSION_ID,
+        PATIENT_ID,
+        DEPARTMENT_ID,
+        BED_ID,
+        RAW_BED_ID,
+        ADMISSION_DATE_KEY,
+        DISCHARGE_DATE_KEY,
+        TO_TIMESTAMP(ADMISSION_DT, 'YYYY-MM-DD HH24:MI:SS') AS ADMISSION_DT,
+        CASE
+            WHEN DISCHARGE_DT IS NOT NULL
+            THEN TO_TIMESTAMP(DISCHARGE_DT, 'YYYY-MM-DD HH24:MI:SS')
+            ELSE NULL
+        END AS DISCHARGE_DT,
+        TO_DATE(EFFECTIVE_DISCHARGE_DATE, 'YYYY-MM-DD') AS EFFECTIVE_DISCHARGE_DATE,
+        ADMISSION_TYPE,
+        PRIMARY_DIAGNOSIS,
+        STAY_STATUS,
+        LOS_CALENDAR_DAYS,
+        LOS_HOURS,
+        EFFECTIVE_BED_DAYS,
+        SAME_DAY_DISCHARGE_FLAG,
+        MISSING_DISCHARGE_FLAG,
+        STALE_MISSING_DISCHARGE_FLAG,
+        PATIENT_OVERLAP_FLAG,
+        BED_OVERLAP_FLAG,
+        BED_REASSIGNED_FLAG
+    FROM EXT_FACT_ADMISSIONS
+) src
+ON (tgt.ADMISSION_ID = src.ADMISSION_ID)
+WHEN MATCHED THEN UPDATE SET
+    tgt.BED_ID                   = src.BED_ID,
+    tgt.DISCHARGE_DT             = src.DISCHARGE_DT,
+    tgt.EFFECTIVE_DISCHARGE_DATE = src.EFFECTIVE_DISCHARGE_DATE,
+    tgt.STAY_STATUS              = src.STAY_STATUS,
+    tgt.LOS_CALENDAR_DAYS        = src.LOS_CALENDAR_DAYS,
+    tgt.LOS_HOURS                = src.LOS_HOURS,
+    tgt.EFFECTIVE_BED_DAYS       = src.EFFECTIVE_BED_DAYS
+WHEN NOT MATCHED THEN INSERT (
+    ADMISSION_ID, PATIENT_ID, DEPARTMENT_ID, BED_ID, RAW_BED_ID,
+    ADMISSION_DATE_KEY, DISCHARGE_DATE_KEY, ADMISSION_DT, DISCHARGE_DT,
+    EFFECTIVE_DISCHARGE_DATE, ADMISSION_TYPE, PRIMARY_DIAGNOSIS, STAY_STATUS,
+    LOS_CALENDAR_DAYS, LOS_HOURS, EFFECTIVE_BED_DAYS,
+    SAME_DAY_DISCHARGE_FLAG, MISSING_DISCHARGE_FLAG, STALE_MISSING_DISCHARGE_FLAG,
+    PATIENT_OVERLAP_FLAG, BED_OVERLAP_FLAG, BED_REASSIGNED_FLAG
+) VALUES (
+    src.ADMISSION_ID, src.PATIENT_ID, src.DEPARTMENT_ID, src.BED_ID, src.RAW_BED_ID,
+    src.ADMISSION_DATE_KEY, src.DISCHARGE_DATE_KEY, src.ADMISSION_DT, src.DISCHARGE_DT,
+    src.EFFECTIVE_DISCHARGE_DATE, src.ADMISSION_TYPE, src.PRIMARY_DIAGNOSIS, src.STAY_STATUS,
+    src.LOS_CALENDAR_DAYS, src.LOS_HOURS, src.EFFECTIVE_BED_DAYS,
+    src.SAME_DAY_DISCHARGE_FLAG, src.MISSING_DISCHARGE_FLAG, src.STALE_MISSING_DISCHARGE_FLAG,
+    src.PATIENT_OVERLAP_FLAG, src.BED_OVERLAP_FLAG, src.BED_REASSIGNED_FLAG
+);
+
+COMMIT;

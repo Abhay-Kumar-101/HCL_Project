@@ -1,0 +1,397 @@
+admission_id,issue_category,severity,resolution
+ADM-003187,Duplicate Admission ID,Medium,Dropped duplicate row (kept first occurrence)
+ADM-002111,Duplicate Admission ID,Medium,Dropped duplicate row (kept first occurrence)
+ADM-003720,Duplicate Admission ID,Medium,Dropped duplicate row (kept first occurrence)
+ADM-007153,Duplicate Admission ID,Medium,Dropped duplicate row (kept first occurrence)
+ADM-000298,Duplicate Admission ID,Medium,Dropped duplicate row (kept first occurrence)
+ADM-001265,Duplicate Admission ID,Medium,Dropped duplicate row (kept first occurrence)
+ADM-002082,Duplicate Admission ID,Medium,Dropped duplicate row (kept first occurrence)
+ADM-007156,Duplicate Admission ID,Medium,Dropped duplicate row (kept first occurrence)
+ADM-007478,Duplicate Admission ID,Medium,Dropped duplicate row (kept first occurrence)
+ADM-001383,Duplicate Admission ID,Medium,Dropped duplicate row (kept first occurrence)
+ADM-007460,Duplicate Admission ID,Medium,Dropped duplicate row (kept first occurrence)
+ADM-005937,Duplicate Admission ID,Medium,Dropped duplicate row (kept first occurrence)
+ADM-006036,Duplicate Admission ID,Medium,Dropped duplicate row (kept first occurrence)
+ADM-004659,Duplicate Admission ID,Medium,Dropped duplicate row (kept first occurrence)
+ADM-007523,Reversed / Invalid Dates,High,Quarantined: Discharge timestamp precedes admission timestamp
+ADM-007528,Reversed / Invalid Dates,High,Quarantined: Discharge timestamp precedes admission timestamp
+ADM-007529,Reversed / Invalid Dates,High,Quarantined: Discharge timestamp precedes admission timestamp
+ADM-007526,Reversed / Invalid Dates,High,Quarantined: Discharge timestamp precedes admission timestamp
+ADM-007522,Reversed / Invalid Dates,High,Quarantined: Discharge timestamp precedes admission timestamp
+ADM-007527,Reversed / Invalid Dates,High,Quarantined: Discharge timestamp precedes admission timestamp
+ADM-007525,Reversed / Invalid Dates,High,Quarantined: Discharge timestamp precedes admission timestamp
+ADM-007524,Reversed / Invalid Dates,High,Quarantined: Discharge timestamp precedes admission timestamp
+ADM-007240,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007288,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007424,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-000173,Stale Missing Discharge Date,High,Imputed stale missing discharge using dept median LOS (4 days)
+ADM-007211,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007422,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007429,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007274,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007417,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007455,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007432,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007478,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007344,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007457,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007375,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007343,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-006984,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007251,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007241,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007386,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007400,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007407,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007189,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007178,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007491,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007403,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007463,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007482,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007374,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007387,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007028,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007476,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007285,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007401,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007477,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007473,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007081,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007290,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007319,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007219,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007350,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007475,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007421,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007376,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007399,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007479,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007405,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007394,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007342,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007355,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-006939,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007317,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007146,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007070,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007271,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007357,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007486,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007233,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007217,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007483,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007472,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007345,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007129,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007256,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007453,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007346,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007308,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007468,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007438,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007272,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007402,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007212,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007347,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007419,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007440,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007456,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-001048,Stale Missing Discharge Date,High,Imputed stale missing discharge using dept median LOS (2 days)
+ADM-006978,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007469,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007488,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007348,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007495,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007392,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007305,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007316,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007434,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007414,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007287,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007471,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007250,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007418,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007416,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007448,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007207,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007461,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007445,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007470,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007228,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-004732,Stale Missing Discharge Date,High,Imputed stale missing discharge using dept median LOS (2 days)
+ADM-007296,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007459,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007489,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007460,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007176,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007446,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007431,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007474,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-003655,Stale Missing Discharge Date,High,Imputed stale missing discharge using dept median LOS (1 days)
+ADM-007293,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007391,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007490,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007433,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007204,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007437,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007462,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007191,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007484,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007301,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007467,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007390,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007299,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007291,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007177,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007464,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007465,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007496,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007378,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007439,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007450,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007426,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007264,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-001566,Stale Missing Discharge Date,High,Imputed stale missing discharge using dept median LOS (3 days)
+ADM-007286,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007452,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007485,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007175,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007318,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007454,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007262,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007430,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007273,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-006893,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007480,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007087,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007420,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007349,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007295,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007213,Active Stay (Missing Discharge at Cutoff),Info,Imputed effective_discharge_date to 2026-06-30 cutoff for active census
+ADM-007517,Patient-Level Overlapping Stay,High,Flagged overlap with ADM-003691 for patient PAT-00121
+ADM-007520,Patient-Level Overlapping Stay,High,Flagged overlap with ADM-000614 for patient PAT-00169
+ADM-007516,Patient-Level Overlapping Stay,High,Flagged overlap with ADM-001892 for patient PAT-00263
+ADM-007503,Patient-Level Overlapping Stay,High,Flagged overlap with ADM-001371 for patient PAT-00385
+ADM-007515,Patient-Level Overlapping Stay,High,Flagged overlap with ADM-006581 for patient PAT-00492
+ADM-007521,Patient-Level Overlapping Stay,High,Flagged overlap with ADM-003845 for patient PAT-00886
+ADM-007514,Patient-Level Overlapping Stay,High,Flagged overlap with ADM-007266 for patient PAT-01411
+ADM-007512,Patient-Level Overlapping Stay,High,Flagged overlap with ADM-006130 for patient PAT-01576
+ADM-007518,Patient-Level Overlapping Stay,High,Flagged overlap with ADM-003989 for patient PAT-01699
+ADM-007519,Patient-Level Overlapping Stay,High,Flagged overlap with ADM-006631 for patient PAT-02137
+ADM-007513,Patient-Level Overlapping Stay,High,Flagged overlap with ADM-003155 for patient PAT-02382
+ADM-007498,Bed-Level Double Booking,High,Reassigned from CARD-021 to CARD-001
+ADM-000164,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-002
+ADM-000207,Bed-Level Double Booking,High,Reassigned from CARD-002 to CARD-004
+ADM-000304,Bed-Level Double Booking,High,Reassigned from CARD-004 to CARD-002
+ADM-000348,Bed-Level Double Booking,High,Reassigned from CARD-004 to CARD-001
+ADM-000390,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-002
+ADM-000436,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-002
+ADM-000562,Bed-Level Double Booking,High,Reassigned from CARD-004 to CARD-001
+ADM-007520,Bed-Level Double Booking,High,Reassigned from EMER-013 to EMER-002
+ADM-000696,Bed-Level Double Booking,High,Reassigned from EMER-002 to EMER-004
+ADM-000688,Bed-Level Double Booking,High,Reassigned from EMER-004 to EMER-005
+ADM-000691,Bed-Level Double Booking,High,Reassigned from EMER-005 to EMER-007
+ADM-000692,Bed-Level Double Booking,High,Reassigned from EMER-007 to EMER-014
+ADM-000695,Bed-Level Double Booking,High,Reassigned from EMER-014 to EMER-024
+ADM-000693,Bed-Level Double Booking,High,Reassigned from EMER-024 to EMER-025
+ADM-000685,Bed-Level Double Booking,High,Reassigned from EMER-025 to OVF-EMER-01
+ADM-000652,Bed-Level Double Booking,High,Reassigned from CARD-004 to CARD-002
+ADM-000752,Bed-Level Double Booking,High,Reassigned from EMER-002 to EMER-001
+ADM-000759,Bed-Level Double Booking,High,Reassigned from CARD-002 to CARD-004
+ADM-000953,Bed-Level Double Booking,High,Reassigned from CARD-004 to CARD-002
+ADM-000986,Bed-Level Double Booking,High,Reassigned from CARD-004 to CARD-002
+ADM-001072,Bed-Level Double Booking,High,Reassigned from CARD-002 to CARD-004
+ADM-007500,Bed-Level Double Booking,High,Reassigned from GMED-006 to GMED-001
+ADM-001154,Bed-Level Double Booking,High,Reassigned from GMED-001 to GMED-011
+ADM-001156,Bed-Level Double Booking,High,Reassigned from GMED-011 to GMED-024
+ADM-001152,Bed-Level Double Booking,High,Reassigned from CARD-004 to CARD-002
+ADM-001157,Bed-Level Double Booking,High,Reassigned from GMED-024 to OVF-GMED-01
+ADM-007503,Bed-Level Double Booking,High,Reassigned from EMER-021 to EMER-003
+ADM-001357,Bed-Level Double Booking,High,Reassigned from CARD-002 to CARD-003
+ADM-001381,Bed-Level Double Booking,High,Reassigned from EMER-003 to EMER-009
+ADM-001419,Bed-Level Double Booking,High,Reassigned from EMER-003 to EMER-002
+ADM-001392,Bed-Level Double Booking,High,Reassigned from CARD-002 to CARD-003
+ADM-001449,Bed-Level Double Booking,High,Reassigned from EMER-002 to EMER-001
+ADM-001424,Bed-Level Double Booking,High,Reassigned from CARD-003 to CARD-001
+ADM-001457,Bed-Level Double Booking,High,Reassigned from EMER-001 to EMER-003
+ADM-001508,Bed-Level Double Booking,High,Reassigned from EMER-002 to EMER-001
+ADM-001472,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-004
+ADM-001544,Bed-Level Double Booking,High,Reassigned from EMER-001 to EMER-002
+ADM-007509,Bed-Level Double Booking,High,Reassigned from EMER-028 to EMER-002
+ADM-001774,Bed-Level Double Booking,High,Reassigned from EMER-002 to EMER-005
+ADM-001818,Bed-Level Double Booking,High,Reassigned from EMER-005 to EMER-003
+ADM-001864,Bed-Level Double Booking,High,Reassigned from EMER-003 to EMER-002
+ADM-001920,Bed-Level Double Booking,High,Reassigned from EMER-005 to EMER-001
+ADM-001913,Bed-Level Double Booking,High,Reassigned from EMER-001 to EMER-002
+ADM-001955,Bed-Level Double Booking,High,Reassigned from ICU-018 to ICU-007
+ADM-001957,Bed-Level Double Booking,High,Reassigned from ICU-007 to ICU-011
+ADM-001963,Bed-Level Double Booking,High,Reassigned from EMER-001 to EMER-002
+ADM-001995,Bed-Level Double Booking,High,Reassigned from ICU-011 to ICU-001
+ADM-002043,Bed-Level Double Booking,High,Reassigned from ICU-001 to ICU-010
+ADM-002054,Bed-Level Double Booking,High,Reassigned from EMER-005 to EMER-001
+ADM-002041,Bed-Level Double Booking,High,Reassigned from ICU-010 to ICU-012
+ADM-002042,Bed-Level Double Booking,High,Reassigned from ICU-012 to ICU-018
+ADM-002128,Bed-Level Double Booking,High,Reassigned from ICU-012 to ICU-003
+ADM-002131,Bed-Level Double Booking,High,Reassigned from ICU-001 to ICU-006
+ADM-007511,Bed-Level Double Booking,High,Reassigned from CARD-022 to CARD-001
+ADM-002104,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-004
+ADM-002103,Bed-Level Double Booking,High,Reassigned from CARD-004 to CARD-016
+ADM-002107,Bed-Level Double Booking,High,Reassigned from CARD-016 to CARD-018
+ADM-002100,Bed-Level Double Booking,High,Reassigned from CARD-018 to OVF-CARD-01
+ADM-002129,Bed-Level Double Booking,High,Reassigned from ICU-006 to ICU-008
+ADM-002178,Bed-Level Double Booking,High,Reassigned from ICU-008 to ICU-002
+ADM-002150,Bed-Level Double Booking,High,Reassigned from CARD-004 to CARD-011
+ADM-002185,Bed-Level Double Booking,High,Reassigned from EMER-001 to EMER-004
+ADM-002183,Bed-Level Double Booking,High,Reassigned from EMER-004 to EMER-005
+ADM-002151,Bed-Level Double Booking,High,Reassigned from CARD-011 to CARD-017
+ADM-002148,Bed-Level Double Booking,High,Reassigned from CARD-017 to CARD-018
+ADM-002192,Bed-Level Double Booking,High,Reassigned from CARD-018 to CARD-001
+ADM-002213,Bed-Level Double Booking,High,Reassigned from ICU-003 to ICU-002
+ADM-002193,Bed-Level Double Booking,High,Reassigned from CARD-004 to CARD-003
+ADM-002217,Bed-Level Double Booking,High,Reassigned from ICU-008 to ICU-010
+ADM-002215,Bed-Level Double Booking,High,Reassigned from ICU-002 to ICU-018
+ADM-002223,Bed-Level Double Booking,High,Reassigned from CARD-017 to CARD-005
+ADM-002248,Bed-Level Double Booking,High,Reassigned from ICU-002 to ICU-006
+ADM-002247,Bed-Level Double Booking,High,Reassigned from ICU-001 to ICU-018
+ADM-002290,Bed-Level Double Booking,High,Reassigned from ICU-001 to ICU-002
+ADM-002291,Bed-Level Double Booking,High,Reassigned from ICU-003 to ICU-009
+ADM-002293,Bed-Level Double Booking,High,Reassigned from ICU-009 to ICU-012
+ADM-002333,Bed-Level Double Booking,High,Reassigned from ICU-006 to ICU-003
+ADM-002314,Bed-Level Double Booking,High,Reassigned from CARD-005 to CARD-010
+ADM-002332,Bed-Level Double Booking,High,Reassigned from ICU-012 to ICU-008
+ADM-002378,Bed-Level Double Booking,High,Reassigned from ICU-010 to ICU-002
+ADM-002350,Bed-Level Double Booking,High,Reassigned from CARD-004 to CARD-006
+ADM-002351,Bed-Level Double Booking,High,Reassigned from CARD-010 to CARD-017
+ADM-002353,Bed-Level Double Booking,High,Reassigned from CARD-006 to CARD-018
+ADM-002435,Bed-Level Double Booking,High,Reassigned from CARD-010 to CARD-001
+ADM-007502,Bed-Level Double Booking,High,Reassigned from CARD-009 to CARD-003
+ADM-002436,Bed-Level Double Booking,High,Reassigned from CARD-018 to CARD-005
+ADM-002494,Bed-Level Double Booking,High,Reassigned from ICU-012 to ICU-002
+ADM-002493,Bed-Level Double Booking,High,Reassigned from ICU-010 to ICU-004
+ADM-002528,Bed-Level Double Booking,High,Reassigned from ICU-003 to ICU-005
+ADM-002547,Bed-Level Double Booking,High,Reassigned from CARD-010 to CARD-004
+ADM-002549,Bed-Level Double Booking,High,Reassigned from CARD-004 to CARD-006
+ADM-002582,Bed-Level Double Booking,High,Reassigned from CARD-010 to CARD-004
+ADM-002611,Bed-Level Double Booking,High,Reassigned from ICU-005 to ICU-003
+ADM-002621,Bed-Level Double Booking,High,Reassigned from CARD-005 to CARD-004
+ADM-002647,Bed-Level Double Booking,High,Reassigned from ICU-001 to ICU-006
+ADM-002646,Bed-Level Double Booking,High,Reassigned from ICU-006 to ICU-008
+ADM-002664,Bed-Level Double Booking,High,Reassigned from CARD-018 to CARD-004
+ADM-002702,Bed-Level Double Booking,High,Reassigned from CARD-004 to CARD-001
+ADM-002738,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-006
+ADM-002764,Bed-Level Double Booking,High,Reassigned from ICU-005 to ICU-003
+ADM-002826,Bed-Level Double Booking,High,Reassigned from ICU-002 to ICU-001
+ADM-002825,Bed-Level Double Booking,High,Reassigned from ICU-001 to ICU-006
+ADM-002868,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-006
+ADM-002898,Bed-Level Double Booking,High,Reassigned from CARD-018 to CARD-004
+ADM-002954,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-006
+ADM-003146,Bed-Level Double Booking,High,Reassigned from CARD-004 to CARD-001
+ADM-007513,Bed-Level Double Booking,High,Reassigned from ICU-008 to ICU-002
+ADM-003201,Bed-Level Double Booking,High,Reassigned from CARD-006 to CARD-003
+ADM-003285,Bed-Level Double Booking,High,Reassigned from ICU-002 to ICU-001
+ADM-003280,Bed-Level Double Booking,High,Reassigned from ICU-001 to ICU-005
+ADM-003243,Bed-Level Double Booking,High,Reassigned from CARD-003 to CARD-012
+ADM-003278,Bed-Level Double Booking,High,Reassigned from ICU-005 to ICU-013
+ADM-003318,Bed-Level Double Booking,High,Reassigned from ICU-001 to ICU-002
+ADM-007510,Bed-Level Double Booking,High,Reassigned from EMER-009 to EMER-002
+ADM-003399,Bed-Level Double Booking,High,Reassigned from ICU-002 to ICU-001
+ADM-003470,Bed-Level Double Booking,High,Reassigned from ICU-013 to ICU-004
+ADM-003447,Bed-Level Double Booking,High,Reassigned from CARD-003 to CARD-002
+ADM-003469,Bed-Level Double Booking,High,Reassigned from ICU-004 to ICU-005
+ADM-003508,Bed-Level Double Booking,High,Reassigned from ICU-004 to ICU-003
+ADM-003618,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-004
+ADM-007504,Bed-Level Double Booking,High,Reassigned from ORTH-009 to ORTH-003
+ADM-003718,Bed-Level Double Booking,High,Reassigned from ICU-003 to ICU-004
+ADM-003761,Bed-Level Double Booking,High,Reassigned from EMER-023 to EMER-001
+ADM-003799,Bed-Level Double Booking,High,Reassigned from EMER-023 to EMER-001
+ADM-003795,Bed-Level Double Booking,High,Reassigned from EMER-001 to EMER-002
+ADM-003845,Bed-Level Double Booking,High,Reassigned from EMER-002 to EMER-003
+ADM-007521,Bed-Level Double Booking,High,Reassigned from CARD-012 to CARD-001
+ADM-003865,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-021
+ADM-003869,Bed-Level Double Booking,High,Reassigned from CARD-021 to CARD-024
+ADM-003905,Bed-Level Double Booking,High,Reassigned from CARD-021 to CARD-011
+ADM-003907,Bed-Level Double Booking,High,Reassigned from CARD-011 to CARD-016
+ADM-003939,Bed-Level Double Booking,High,Reassigned from EMER-003 to EMER-002
+ADM-003908,Bed-Level Double Booking,High,Reassigned from CARD-016 to CARD-019
+ADM-003910,Bed-Level Double Booking,High,Reassigned from CARD-019 to OVF-CARD-01
+ADM-003951,Bed-Level Double Booking,High,Reassigned from CARD-011 to CARD-001
+ADM-003981,Bed-Level Double Booking,High,Reassigned from EMER-002 to EMER-003
+ADM-004020,Bed-Level Double Booking,High,Reassigned from EMER-002 to EMER-001
+ADM-004017,Bed-Level Double Booking,High,Reassigned from EMER-001 to EMER-003
+ADM-004036,Bed-Level Double Booking,High,Reassigned from CARD-021 to CARD-001
+ADM-007518,Bed-Level Double Booking,High,Reassigned from GMED-030 to GMED-025
+ADM-004105,Bed-Level Double Booking,High,Reassigned from EMER-002 to EMER-001
+ADM-004111,Bed-Level Double Booking,High,Reassigned from EMER-001 to EMER-003
+ADM-004116,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-003
+ADM-004167,Bed-Level Double Booking,High,Reassigned from CARD-003 to CARD-014
+ADM-004199,Bed-Level Double Booking,High,Reassigned from CARD-014 to CARD-002
+ADM-004200,Bed-Level Double Booking,High,Reassigned from CARD-002 to CARD-015
+ADM-004198,Bed-Level Double Booking,High,Reassigned from CARD-015 to CARD-016
+ADM-004282,Bed-Level Double Booking,High,Reassigned from CARD-015 to CARD-001
+ADM-004360,Bed-Level Double Booking,High,Reassigned from CARD-003 to CARD-001
+ADM-004401,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-003
+ADM-004402,Bed-Level Double Booking,High,Reassigned from CARD-015 to CARD-014
+ADM-004445,Bed-Level Double Booking,High,Reassigned from CARD-003 to CARD-001
+ADM-004483,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-003
+ADM-004517,Bed-Level Double Booking,High,Reassigned from CARD-014 to CARD-002
+ADM-004583,Bed-Level Double Booking,High,Reassigned from CARD-003 to CARD-001
+ADM-004619,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-003
+ADM-004771,Bed-Level Double Booking,High,Reassigned from PEDI-011 to PEDI-004
+ADM-004770,Bed-Level Double Booking,High,Reassigned from PEDI-004 to PEDI-007
+ADM-004791,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-003
+ADM-007505,Bed-Level Double Booking,High,Reassigned from PEDI-010 to PEDI-001
+ADM-005372,Bed-Level Double Booking,High,Reassigned from PEDI-001 to PEDI-008
+ADM-005402,Bed-Level Double Booking,High,Reassigned from PEDI-008 to PEDI-002
+ADM-005401,Bed-Level Double Booking,High,Reassigned from PEDI-002 to PEDI-006
+ADM-005442,Bed-Level Double Booking,High,Reassigned from PEDI-006 to PEDI-001
+ADM-007497,Bed-Level Double Booking,High,Reassigned from ORTH-025 to ORTH-007
+ADM-005878,Bed-Level Double Booking,High,Reassigned from ORTH-007 to OVF-ORTH-01
+ADM-007508,Bed-Level Double Booking,High,Reassigned from GMED-019 to GMED-007
+ADM-005912,Bed-Level Double Booking,High,Reassigned from GMED-007 to GMED-008
+ADM-007501,Bed-Level Double Booking,High,Reassigned from ORTH-016 to ORTH-004
+ADM-006202,Bed-Level Double Booking,High,Reassigned from ORTH-004 to ORTH-007
+ADM-006281,Bed-Level Double Booking,High,Reassigned from ORTH-007 to ORTH-001
+ADM-006283,Bed-Level Double Booking,High,Reassigned from ORTH-001 to ORTH-004
+ADM-006326,Bed-Level Double Booking,High,Reassigned from ORTH-001 to ORTH-004
+ADM-006371,Bed-Level Double Booking,High,Reassigned from ORTH-001 to ORTH-002
+ADM-006422,Bed-Level Double Booking,High,Reassigned from ORTH-002 to ORTH-001
+ADM-006461,Bed-Level Double Booking,High,Reassigned from ORTH-002 to ORTH-001
+ADM-007507,Bed-Level Double Booking,High,Reassigned from PEDI-017 to PEDI-001
+ADM-007506,Bed-Level Double Booking,High,Reassigned from CARD-002 to CARD-003
+ADM-007515,Bed-Level Double Booking,High,Reassigned from CARD-026 to CARD-004
+ADM-006587,Bed-Level Double Booking,High,Reassigned from CARD-004 to CARD-006
+ADM-006588,Bed-Level Double Booking,High,Reassigned from CARD-003 to CARD-012
+ADM-006602,Bed-Level Double Booking,High,Reassigned from ORTH-002 to ORTH-001
+ADM-006586,Bed-Level Double Booking,High,Reassigned from CARD-012 to CARD-013
+ADM-006631,Bed-Level Double Booking,High,Reassigned from ORTH-001 to ORTH-002
+ADM-006665,Bed-Level Double Booking,High,Reassigned from CARD-013 to CARD-003
+ADM-007519,Bed-Level Double Booking,High,Reassigned from ORTH-002 to ORTH-005
+ADM-006711,Bed-Level Double Booking,High,Reassigned from ORTH-005 to ORTH-001
+ADM-006754,Bed-Level Double Booking,High,Reassigned from ORTH-002 to ORTH-005
+ADM-006861,Bed-Level Double Booking,High,Reassigned from ORTH-005 to ORTH-001
+ADM-006895,Bed-Level Double Booking,High,Reassigned from CARD-012 to CARD-013
+ADM-007000,Bed-Level Double Booking,High,Reassigned from ORTH-002 to ORTH-005
+ADM-007032,Bed-Level Double Booking,High,Reassigned from CARD-013 to CARD-001
+ADM-007031,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-012
+ADM-007085,Bed-Level Double Booking,High,Reassigned from ORTH-005 to ORTH-001
+ADM-007070,Bed-Level Double Booking,High,Reassigned from CARD-013 to CARD-001
+ADM-007499,Bed-Level Double Booking,High,Reassigned from ICU-006 to ICU-003
+ADM-007191,Bed-Level Double Booking,High,Reassigned from ICU-003 to ICU-007
+ADM-007167,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-006
+ADM-007240,Bed-Level Double Booking,High,Reassigned from ICU-007 to ICU-004
+ADM-007205,Bed-Level Double Booking,High,Reassigned from CARD-006 to CARD-002
+ADM-007252,Bed-Level Double Booking,High,Reassigned from CARD-002 to CARD-004
+ADM-007285,Bed-Level Double Booking,High,Reassigned from CARD-002 to CARD-003
+ADM-007288,Bed-Level Double Booking,High,Reassigned from CARD-001 to CARD-006
+ADM-007291,Bed-Level Double Booking,High,Reassigned from CARD-003 to CARD-007
+ADM-007514,Bed-Level Double Booking,High,Reassigned from ORTH-021 to ORTH-013
+ADM-007319,Bed-Level Double Booking,High,Reassigned from ICU-004 to ICU-001
+ADM-007287,Bed-Level Double Booking,High,Reassigned from CARD-007 to CARD-013
+ADM-007357,Bed-Level Double Booking,High,Reassigned from ICU-001 to ICU-003
+ADM-007348,Bed-Level Double Booking,High,Reassigned from ORTH-013 to ORTH-003
+ADM-007413,Bed-Level Double Booking,High,Reassigned from CARD-006 to CARD-002
+ADM-007424,Bed-Level Double Booking,High,Reassigned from ORTH-003 to ORTH-001
+ADM-007453,Bed-Level Double Booking,High,Reassigned from CARD-006 to CARD-002
+ADM-007474,Bed-Level Double Booking,High,Reassigned from ORTH-001 to ORTH-004
+ADM-007470,Bed-Level Double Booking,High,Reassigned from ORTH-004 to ORTH-010
